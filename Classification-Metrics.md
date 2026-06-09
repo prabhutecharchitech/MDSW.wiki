@@ -41,7 +41,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 
 
 **Example:**
-You are fishing. And you intend to catch only fishes not any other sea creature
+You are fishing. And you intend to catch only fishes, and not any other sea creature
 
 1. Precision: Have you picked up only what you wanted?
 1. Sensitivity: Are you sure you dint reject what you wanted?
