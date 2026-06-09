@@ -6,7 +6,7 @@ True Negative TN- predicted negative and its correct
 False Negative FN- predicted negative and its wrong
 
 
-|pred/truth|	True|	False|
+|predicted/real|	True|	False|
 |:-|-|-:|
 |Positive|	TP|	FP|
 |Negative|	TN|	FN|
