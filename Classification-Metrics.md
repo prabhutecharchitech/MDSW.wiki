@@ -43,7 +43,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 **Example:**
 You are fishing. And you intend to catch only fishes, and not any other sea creature
 
-1. Precision: how confident are you that what you picked up is what you wanted(fish)
-1. Sensitivity: Are you sure you caught what you wanted(fish) when it hits net?
-1. Specificity: Have you made sure what ever you dint pick up are not fish?
-1. Accuracy: How correct are you in your decision, irrespective of pickup or rejection
+1. Precision: Most of the creatures you collected are fish
+1. Sensitivity: Ability to sense real fish is good
+1. Specificity: Ability to sense other creatures is good
+1. Accuracy: Your overall decision to collect or let go were mostly correct
