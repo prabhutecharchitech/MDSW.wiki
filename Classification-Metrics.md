@@ -6,10 +6,11 @@
 * False Negative FN- predicted negative and its wrong
 
 
-|predicted/real|	True|	False|
+|predicted/real|	Real Ng True|	Real Ps False|
 |:-|-|-:|
-|Positive|	TP|	FP|
 |Negative|	TN|	FN|
+|Positive|	FP|	TP|
+
 
 ### Accuracy
 $$
