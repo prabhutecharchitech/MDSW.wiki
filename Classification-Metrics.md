@@ -7,6 +7,8 @@ False Negative FN- predicted negative and its wrong
 
 
 pred/truth	True	False
-|:-|-|-:|
+
+***
+
 Positive	TP	FP
 Negative	TN	FN
