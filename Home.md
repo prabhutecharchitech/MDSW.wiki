@@ -1,6 +1,6 @@
 Welcome to the MDSW wiki!
 
-Data has patterns, Usually! this is..
+Data has patterns, Usually, that is!
 Patterns can be modeled
 But models never reflect reality in absolute sense
 
