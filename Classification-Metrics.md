@@ -36,7 +36,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 - How true are your positive predictions
 > **Sensitivity:** _Percentage of real positives predicted_
 - What percentage of real positives are predicted
-> **Specificity:** _Percentage of real negatives predicted_
+> **Specificity/recall:** _Percentage of real negatives predicted_
 - What percentage of real negatives are predicted
 
 
