@@ -47,4 +47,4 @@ You are starting to collect whatever you think is fish and put it in fish tub
 1. Accuracy: **Your overall decision accuracy** to collect and/or let go creatures on net
 1. Precision: **Percentage of actual fish contained in fish tub** (That might also have other creatures mistaken as fish)
 1. Sensitivity: Percentage of **real fish collected from the overall real fish** on the net
-1. Specificity: Percentage of **rejected non-fish creatures from over all non-fish creatures** on net
+1. Specificity: Percentage of **real non-fish creatures rejected from over all non-fish creatures** on net
