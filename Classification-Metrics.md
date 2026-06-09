@@ -25,3 +25,6 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 - Cost of error not reflected
 - Multi-class problems not addressed
 - Confidence in prediction not known due above issues
+
+
+<img width="769" height="284" alt="image" src="https://github.com/user-attachments/assets/c653f063-e22d-4a62-9360-9e695c790885" />
