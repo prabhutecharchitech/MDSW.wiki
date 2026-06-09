@@ -12,5 +12,6 @@
 |Negative|	TN|	FN|
 
 ### Accuracy
-
+$$
 \frac{a}{b}
+$$
