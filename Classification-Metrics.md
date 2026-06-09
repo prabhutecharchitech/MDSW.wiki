@@ -34,16 +34,16 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 - How true are your predictions
 > **Precision:** _Percentage of positive predictions that are correct_
 - How true are your positive predictions
-> **Sensitivity:** _Percentage of real positives predicted_
+> **Sensitivity/Recall:** _Percentage of real positives predicted_
 - What percentage of real positives are predicted
-> **Specificity/Recall:** _Percentage of real negatives predicted_
+> **Specificity:** _Percentage of real negatives predicted_
 - What percentage of real negatives are predicted
 
 
 **Example:**
 You are fishing. And you intend to catch only fishes, and not any other sea creature
 
+1. Accuracy: Your overall decision to collect or let go were mostly correct
 1. Precision: Most of the creatures you collected are fish
 1. Sensitivity: Ability to sense real fish is good
 1. Specificity: Ability to sense other creatures is good
-1. Accuracy: Your overall decision to collect or let go were mostly correct
