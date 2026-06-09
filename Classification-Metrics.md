@@ -38,3 +38,12 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 - What percentage of real positives have I picked up
 > **Specificity:** _Percentage of real negatives predicted_
 - What percentage of real negatives have I picked up
+
+
+**Example:**
+You are fishing. And you intend to catch only fishes not any other sea creature
+
+1. Precision: Have you picked up only what you wanted?
+1. Sensitivity: Are you sure you dint reject what you wanted?
+1. Specificity: Have you made sure you dint pick up anything you dint want?
+1. Accuracy: How correct are you in your decision irrespective of acceptance and rejection
