@@ -63,7 +63,7 @@ $$
 You are fishing. And you intend to catch only fishes, and not any other sea creature. Now you are pulling the net with loads of creatures caught on it.
 You are starting to collect whatever you think is fish and put it in fish tub, and what ever you think is not fish you let it go to water.
 
-1. Accuracy: Your overall percentage of **correct decisions to collect and/or let go** creatures on net
+1. Accuracy: Percentage of your **correct decisions from over all decisions to collect and/or let go** creatures on net
 1. Precision: **Percentage of real fish contained in fish tub** (That might also have other creatures mistaken as fish)
 1. Sensitivity: Percentage of **real fish collected from the overall real fish** on the net
 1. Specificity: Percentage of **real non-fish creatures rejected from over all non-fish creatures** on net
