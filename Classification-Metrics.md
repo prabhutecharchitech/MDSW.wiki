@@ -30,20 +30,33 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 
 <img width="769" height="284" alt="image" src="https://github.com/user-attachments/assets/c653f063-e22d-4a62-9360-9e695c790885" />
 
-**Accuracy:** _Percentage of correct prediction **on given data**_
-How true are your predictions
+* **Accuracy:** _Percentage of correct prediction **on given data**_
+- How true are your predictions
 
 $$
-Accuracy = \frac{All correct predictions (TP + TN}{All prediction (TP + TF + FP + FN)}
+\frac{All correct predictions (TP + TN)}{All prediction (TP + TF + FP + FN)}
 $$
 
 > **Precision:** _Percentage of positive predictions that are correct_
 - How true are your positive predictions
+
+$$
+\frac{Correct positive predictions (TP)}{Total Positive predictions (TP + FP)}
+$$
+
 > **Sensitivity/Recall:** _Percentage of real positives predicted_
 - What percentage of real positives are predicted
+
+$$
+\frac{Correct positive predictions (TP)}{Total real postives (TP + FN)}
+$$
+
 > **Specificity:** _Percentage of real negatives predicted_
 - What percentage of real negatives are predicted
 
+$$
+\frac{Correct negative predictions (TN) }{Total real negatives (TN + FP)}
+$$
 
 **Example:**
 You are fishing. And you intend to catch only fishes, and not any other sea creature. Now you are pulling the net with loads of creatures caught on it.
