@@ -1,3 +1,4 @@
+\usepackage{amsmath} % Put this in your preamble
 ## Basics
 
 * True Positive TP - correct predicted positive
