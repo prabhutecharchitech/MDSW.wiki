@@ -1,4 +1,4 @@
-\usepackage{amsmath} % Put this in your preamble
+
 ## Basics
 
 * True Positive TP - correct predicted positive
@@ -35,7 +35,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 - How true are your predictions
 
 $$
-\frac\{All correct predictions (TP + TN)\}\{All prediction (TP + TF + FP + FN)\}
+\frac{\text{All correct predictions (TP + TN)}}{\text{All predictions (TP + TN + FP + FN)}}
 $$
 
 > **Precision:** _Percentage of positive predictions that are correct_
