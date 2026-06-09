@@ -1,7 +1,9 @@
 Welcome to the MDSW wiki!
 
 Data has patterns, Usually, that is!
+
 Patterns can be modeled
+
 But models never reflect reality in absolute sense
 
 "All models are wrong, but some are useful"
