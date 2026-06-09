@@ -30,10 +30,10 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 
 <img width="769" height="284" alt="image" src="https://github.com/user-attachments/assets/c653f063-e22d-4a62-9360-9e695c790885" />
 
-> **Accuracy:** _Percentage of correct prediction **on given data**_
-- How true are your predictions
+**Accuracy:** _Percentage of correct prediction **on given data**_
+How true are your predictions
 $$
-A = \frac{All correct predictions (TP + TN)}{All prediction (TP + TF + FP + FN)}
+\frac{All correct predictions (TP + TN)}{All prediction (TP + TF + FP + FN)}
 $$
 > **Precision:** _Percentage of positive predictions that are correct_
 - How true are your positive predictions
