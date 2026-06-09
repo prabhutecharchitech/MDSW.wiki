@@ -16,4 +16,4 @@ $$
 Accuracy = \frac{TP+TN}{TP + TN + FP + FN}
 $$
 
-In ideal condition if accuracy is 100% then we hardly have any need for other kinds of metrics. But accuracy is never hundred percent in reality, it can be very close to 100, like 99%. But if the 1% predicts a person to be ngeative while they may actually have cancer, we might end up not treating that one person and end in a morally disastrous situation. Those are situations where other paramters are required that focus on either side of the prediction like TP or TN.
+In ideal condition if accuracy is 100% then we hardly have any need for other kinds of metrics. But accuracy is never hundred percent in reality, it can be very close to 100, like 99%. But if the 1% predicts a person to be ngeative while they may actually have cancer, we might end up not treating that one person and end in a morally disastrous situation. Those are situations where other paramters are required, that focus' on either side of the prediction like TP or TN.
