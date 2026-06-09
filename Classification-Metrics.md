@@ -13,5 +13,5 @@
 
 ### Accuracy
 $$
-\frac{a}{b}
+Accuracy = \frac{TP+TF}{TP + TF + FP + FN}
 $$
