@@ -41,7 +41,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 
 
 **Example:**
-You are fishing. And you intend to catch only fishes, and not any other sea creature
+You are fishing. And you intend to catch only fishes, and not any other sea creature. Now you are pulling the net with loads of creatures caught on it.
 
 1. Accuracy: Your overall decision accuracy to collect and/or let go creatures on net
 1. Precision: percentage of fish among collected creatures from net
