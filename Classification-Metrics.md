@@ -1,9 +1,9 @@
 ## Basics
 
-* True Positive TP - predicted postive and its correct
-* False Positive FP- Predicted positive and its wrong
-* True Negative TN- predicted negative and its correct
-* False Negative FN- predicted negative and its wrong
+* True Positive TP - correct predicted positive
+* False Positive FP- wrong Predicted positive
+* True Negative TN- correct predicted negative
+* False Negative FN- wrong predicted negative
 
 
 |predicted/real|	Real Ng |	Real Ps |
