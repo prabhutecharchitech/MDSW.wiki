@@ -43,7 +43,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 **Example:**
 You are fishing. And you intend to catch only fishes, and not any other sea creature
 
-1. Accuracy: Your overall decision accuracy to collect and/or let go creatures 
+1. Accuracy: Your overall decision accuracy to catch and/or let go creatures 
 1. Precision: percentage of caught creature that are fish
 1. Sensitivity: Percentage of fish caught
 1. Specificity: Percentage of Non-fish creature let go
