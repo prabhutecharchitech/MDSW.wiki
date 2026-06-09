@@ -31,9 +31,10 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 <img width="769" height="284" alt="image" src="https://github.com/user-attachments/assets/c653f063-e22d-4a62-9360-9e695c790885" />
 
 > **Accuracy:** _precentage of corrrect prediction **on given data**_
-
+how far am I correct
 > **Precision:** _Percetage of predictions that has real postives_
-
+how precise am I in my positive prediction
 > **Sensitivity:** _Percentage of real positives predicted_
-
+how sensitive am I to real positives
 > **Specificity:** _Percentage of real negatives predicted_
+how specific am I about real negatives
