@@ -32,9 +32,11 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 
 **Accuracy:** _Percentage of correct prediction **on given data**_
 How true are your predictions
+
 $$
 Accuracy = \frac{TP+TN}{TP + TN + FP + FN}
 $$
+
 > **Precision:** _Percentage of positive predictions that are correct_
 - How true are your positive predictions
 > **Sensitivity/Recall:** _Percentage of real positives predicted_
