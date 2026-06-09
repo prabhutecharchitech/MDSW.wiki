@@ -45,5 +45,5 @@ You are fishing. And you intend to catch only fishes, and not any other sea crea
 
 1. Precision: how confident are you that what you picked up is what you wanted(fish)
 1. Sensitivity: Are you sure you caught what you wanted(fish) when it hits net?
-1. Specificity: Have you made sure you dint pick up anything you dint want(other creatures?
-1. Accuracy: How correct are you in your decision irrespective of pickup or rejection
+1. Specificity: Have you made sure you dint pick up anything you other than fish, that hit net?
+1. Accuracy: How correct are you in your decision, irrespective of pickup or rejection
