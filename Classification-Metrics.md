@@ -34,7 +34,7 @@ Another reason why accuracy does not reflect reality is due to reason, that we r
 How true are your predictions
 
 $$
-Accuracy = \frac{TP+TN}{TP + TN + FP + FN}
+Accuracy = \frac{All correct predictions (TP + TN}{All prediction (TP + TF + FP + FN)}
 $$
 
 > **Precision:** _Percentage of positive predictions that are correct_
