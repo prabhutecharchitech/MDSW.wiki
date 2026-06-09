@@ -1,4 +1,4 @@
-# Basics
+## Basics
 
 * True Positive TP - predicted postive and its correct
 * False Positive FP- Predicted positive and its wrong
@@ -11,4 +11,6 @@
 |Positive|	TP|	FP|
 |Negative|	TN|	FN|
 
-## Accuracy
+### Accuracy
+
+\frac{a}{b}
