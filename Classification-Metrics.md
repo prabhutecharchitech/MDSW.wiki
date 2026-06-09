@@ -21,7 +21,7 @@ In ideal condition if accuracy is 100% then we hardly have any need for other ki
 Another reason why accuracy does not reflect reality is due to reason, that we rarely get data that has balanced share of classes. Accuracy is not useful at cases when data is not balanced and accuracy does not reflect the nature of the data on which it is trained. If the data sample has majority of data reflecting one class while rest of class(s) remain to be minority, then larger value of accuracy might be due to majority class of the data.
 
 - Accuracy is not useful on imbalanced data
-- Error types not distinct
+- Error types not distinct (FP or FN)
 - Cost of error not reflected
 - Multi-class problems not addressed
 - Confidence in prediction not known due above issues
