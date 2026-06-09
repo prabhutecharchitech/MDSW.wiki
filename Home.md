@@ -1,6 +1,6 @@
 Welcome to the MDSW wiki!
 
-Data has patterns, Usually, that is!
+Data has patterns, usually!
 
 Patterns can be modeled
 
