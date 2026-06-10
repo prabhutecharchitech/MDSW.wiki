@@ -7,7 +7,7 @@
 * False Negative FN- wrong predicted negative
 
 
-|predicted/real|	Real Ng |	Real Ps |
+|predicted/real|	Real Neg |	Real Pos |
 |:-|-|-:|
 |Negative|	TN|	FN|
 |Positive|	FP|	TP|
