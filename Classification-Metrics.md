@@ -20,7 +20,7 @@ $$
 
 In ideal condition if accuracy is 100% then we hardly have any need for other kinds of metrics. But accuracy is never hundred percent in reality, it can be very close to 100, like 99%. But if the 1% predicts a person to be negative while they may actually have cancer, we might end up not treating that one person and end in a morally disastrous situation. Those are situations where other metrics are required, that focus' on either side of the prediction like TP or TN. 
 
-Another reason why accuracy does not reflect reality is due to reason, that we rarely get data that has balanced share of classes. Accuracy is not useful at cases when data is not balanced and accuracy does not reflect the nature of the data on which it is trained. If the data sample has majority of data reflecting one class while rest of class(s) remain to be minority, then larger value of accuracy might be due to majority class of the data.
+Another reason why accuracy does not reflect reality is that, we rarely get data that has balanced share of classes. Accuracy is not useful in cases where data is not balanced and accuracy does not reflect the nature of the data on which it is trained. If the data sample has majority of data reflecting one class while other class remain to be minority, then larger value of accuracy might be due to majority class of the data.
 
 - Accuracy is not useful on imbalanced data
 - Error types not distinct (FP or FN)
