@@ -76,6 +76,9 @@ But if we try to ensure that tub does not have any non-fish creatures then numbe
 
 ## Summary:
 **Accuracy** is to _ensure maximum correct decisions_
+
 **Precision** is to _ensure only positives are selected_
+
 **Sensitivity** is to _select maximum possible positives_
+
 **Specificity** is to _reject maximum possible negatives_
