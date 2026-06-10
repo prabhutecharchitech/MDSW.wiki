@@ -72,7 +72,7 @@ You are starting to collect whatever you think is fish and put it in fish tub, a
 When we want to make sure we don't miss any real fish on net (i.e. **increase sensitivity**), we might tend to collect as much as possible in tub by relaxing rejection criteria of creatures, and we might end up having more non-fish creatures in tub. This reduces Precision of the collection in tub. 
 So **increase in sensitivity tends to reduce precision**. 
 
-But if we try to ensure that tub does not have any non-fish creatures then number of fish we might reject, through strict selection criteria, will be higher. So **increase in precision will reduce sensitivity**. On contrary **_increase in precision may increase specificity_.**
+But if we try to ensure that tub does not have any non-fish creatures then number of fish we might reject, through strict selection criteria, will be higher. So **increase in precision will reduce sensitivity**.
 
 ## Summary:
 **Accuracy**: _Ensure maximum correct decisions_
