@@ -69,5 +69,5 @@ You are starting to collect whatever you think is fish and put it in fish tub, a
 1. Specificity: **Percentage of real non-fish creatures you let go**, from over all non-fish creatures on net
 
 ### Precision and Sensitivity effects on each other
-When we want to make sure we don't miss any real fish on net we might tend collect as much as possible in tub, This reduces Precision of the collection in tub. Meaning, we might end up having more non-fish creatures in tub.
-So when fosuc on sensitivity precision might go down.
+When we want to make sure we don't miss any real fish on net we might tend collect as much as possible in tub, we might end up having more non-fish creatures in tub. This reduces Precision of the collection in tub. 
+So when we focus on sensitivity, precision might go down.
