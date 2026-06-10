@@ -75,6 +75,6 @@ So **increase in sensitivity tends to reduce precision**.
 But if we try to ensure that tub does not have any non-fish creatures then number of fish we might reject, through strict selection criteria, will be higher. So **increase in precision will reduce sensitivity**. On contrary **_increase in precision may increase specificity_.**
 
 Summary:
-**Precision** is Making sure only positives are selected
-**Sensitivity** is not maximum possible positives are selected 
-**Specificty** is making maximum negatives are rejected
+## **Precision** is Making sure only positives are selected
+## **Sensitivity** is not maximum possible positives are selected 
+## **Specificty** is making maximum negatives are rejected
