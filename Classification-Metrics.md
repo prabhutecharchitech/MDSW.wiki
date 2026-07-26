@@ -6,9 +6,7 @@
 * True Negative TN- correct predicted negative
 * False Negative FN- wrong predicted negative
 
-<img width="425" height="213" alt="image" src="https://github.com/user-attachments/assets/10d4ff4c-37d4-43ba-876b-41f51da8f7fe" />
-
-<img width="766" height="470" alt="image" src="https://github.com/user-attachments/assets/baab1ba3-0912-47fe-ab44-f39b5a5c6c10" />
+<img width="827" height="441" alt="image" src="https://github.com/user-attachments/assets/f4fcdd7e-8b81-47e0-8338-f86021732b03" />
 
 
 |predicted/real|	Real Neg |	Real Pos |
