@@ -71,9 +71,9 @@ You are fishing. And you intend to catch only fishes, and not any other sea crea
 You are starting to collect whatever you think is fish and put it in fish tub, and what ever you think is not fish you let it go to water.
 
 1. Accuracy: **Percentage of your correct decisions**, out of over all decisions, to collect or let go creatures on net
-1. Precision: **Percentage of real fish out of all the creatures contained in tub**
-1. Sensitivity: **Percentage of real fish collected from net**, out of the overall real fish on the net
-1. Specificity: **Percentage of real non-fish creatures you let go**, out of over all non-fish creatures on net
+1. Precision: **Percentage of real fish out of all the creatures collected in tub**
+1. Sensitivity: **Percentage of real fish collected from net**, out of the overall real fish present on net
+1. Specificity: **Percentage of real non-fish creatures you let go**, out of over all non-fish creatures present on net
 
 ### Precision and Sensitivity effects on each other
 When we want to make sure we don't miss any real fish on net (i.e. **increase sensitivity**), we might tend to collect as much as possible in tub by relaxing rejection criteria of creatures, and we might end up having more non-fish creatures in tub. This reduces Precision of the collection in tub. 
