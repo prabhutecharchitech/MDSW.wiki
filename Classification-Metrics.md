@@ -8,8 +8,7 @@
 
 <img width="425" height="213" alt="image" src="https://github.com/user-attachments/assets/10d4ff4c-37d4-43ba-876b-41f51da8f7fe" />
 
-
-<img width="1233" height="746" alt="image" src="https://github.com/user-attachments/assets/447aa037-5211-434a-af36-26059b8c2e8e" />
+<img width="766" height="470" alt="image" src="https://github.com/user-attachments/assets/baab1ba3-0912-47fe-ab44-f39b5a5c6c10" />
 
 
 |predicted/real|	Real Neg |	Real Pos |
