@@ -1,6 +1,3 @@
-
-<img width="1001" height="668" alt="image" src="https://github.com/user-attachments/assets/32aaa5b9-15d4-4bc1-a9aa-88cb9a2d482d" />
-
 Running a linear regression in R is straightforward. Type `lm()`, hit enter, and you get a wall of numbers. But what do those numbers actually *mean*? Whether you are fitting a [simple linear regression](/docs/simple-linear-regression/) with one predictor or a model with several variables, understanding the output is where the real analysis begins.
 
 In this guide we will walk through every line of R's `summary(lm())` output: the coefficient estimates, standard errors, t-values, p-values, R-squared, adjusted R-squared, the F-statistic, and the residual standard error. By the end you will be able to read any regression table with confidence and explain the results to a non-technical audience.
@@ -17,14 +14,18 @@ The heart of any regression output is the **coefficients table**. Each row repre
 ### The t-Value Formula
 
 Each coefficient's t-value is calculated as:
-$ t=β^jSE(β^j)t = \\frac{\\hat{\\beta}\_j}{\\text{SE}(\\hat{\\beta}\_j)}t=SE(β^​j​)β^​j​​ $
+$$
+t = \frac{\hat{\beta}_j}{\text{SE}(\hat{\beta}_j)}
+$$
 A large absolute t-value pushes the p-value toward zero, strengthening evidence against the null hypothesis that the coefficient equals zero. If you are comparing coefficients between models, the [adjusted R-squared documentation](/docs/adjusted-r-squared/) explains how penalizing for extra predictors keeps model comparison fair.
 
 ## Understanding R-Squared and Adjusted R-Squared
 
 **R-squared** tells you the proportion of variance in the dependent variable explained by the model. It ranges from 0 to 1. The formula is:
 
-R2=1−SSresSStotR^2 = 1 - \\frac{\\text{SS}\_{\\text{res}}}{\\text{SS}\_{\\text{tot}}}R2=1−SStot​SSres​​
+$$
+R^2 = 1 - \frac{\text{SS}_{\text{res}}}{\text{SS}_{\text{tot}}}
+$$
 
 An R-squared of 0.85 means the model explains 85% of the variance in the outcome. However, R-squared always increases when you add predictors -- even noise variables. That is why R reports **Adjusted R-squared**, which penalizes model complexity. You can compute this metric instantly with the [adjusted R-squared calculator](/calculator/adjusted-r-squared/). For a visual comparison between the two metrics, read our blog post on [adjusted R-squared vs R-squared](/blogs/adjusted-r-squared-vs-r-squared/).
 
@@ -38,7 +39,9 @@ An R-squared of 0.85 means the model explains 85% of the variance in the outcome
 
 While individual t-tests examine one coefficient at a time, the **F-statistic** tests whether the model as a whole explains a statistically significant amount of variance. The formula is:
 
-F=MSmodelMSresidual=SSmodel/pSSres/(n−p−1)F = \\frac{\\text{MS}\_{\\text{model}}}{\\text{MS}\_{\\text{residual}}} = \\frac{\\text{SS}\_{\\text{model}} / p}{\\text{SS}\_{\\text{res}} / (n - p - 1)}F=MSresidual​MSmodel​​=SSres​/(n−p−1)SSmodel​/p​
+$$
+F = \frac{\text{MS}_{\text{model}}}{\text{MS}_{\text{residual}}} = \frac{\text{SS}_{\text{model}} / p}{\text{SS}_{\text{res}} / (n - p - 1)}
+$$
 
 A large F-value with a small p-value means at least one predictor has a nonzero relationship with the outcome. A non-significant F-statistic suggests that none of the predictors contribute meaningfully, and the model is no better than simply using the mean. For more on how the F-test relates to ANOVA decomposition, see the [F-test ANOVA documentation](/docs/f-test-anova/).
 
@@ -54,7 +57,9 @@ Tracking RSE alongside R-squared gives you both a proportion-based and an absolu
 
 P-values answer a binary question. Confidence intervals tell you more: the plausible range for each coefficient. The 95% confidence interval for a coefficient is:
 
-β^j±tα/2, n−p−1⋅SE(β^j)\\hat{\\beta}\_j \\pm t\_{\\alpha/2, \\, n-p-1} \\cdot \\text{SE}(\\hat{\\beta}\_j)β^​j​±tα/2,n−p−1​⋅SE(β^​j​)
+$$
+\hat{\beta}_j \pm t_{\alpha/2, \, n-p-1} \cdot \text{SE}(\hat{\beta}_j)
+$$
 
 If the interval does not contain zero, the coefficient is significant at the 5% level. More importantly, the width of the interval shows how precisely the effect is estimated. Narrow intervals indicate high precision; wide intervals suggest you may need more data or that the predictor has a weak signal.
 
@@ -83,6 +88,53 @@ Use this checklist every time you run a regression:
 
 A regression summary is only the starting point of your analysis. Before trusting the numbers, verify that the model assumptions hold: linearity, independence of errors, constant variance (homoscedasticity), and normality of residuals. The [R-squared documentation](/docs/r-squared/) explains how the coefficient of determination behaves under different assumption violations. If you are comparing regression to group-comparison methods, our blog on [ANOVA vs regression](/blogs/anova-vs-regression/) clarifies when each approach is appropriate.
 
+## R Code Demonstration
+
+The following R script fits a multiple regression on the `mtcars` dataset, extracts the summary, prints confidence intervals, and produces a residuals-vs-fitted diagnostic plot. Run it interactively to follow along with the interpretation above.
+>
+```r
+# How to Interpret Regression Output Step by Step
+set.seed(42)
+data(mtcars)
+
+# Fit a multiple linear regression
+model <- lm(mpg ~ wt + hp + qsec, data = mtcars)
+
+# Print the full summary
+cat("=== Full Regression Summary ===\n")
+s <- summary(model)
+print(s)
+
+# Extract and explain key components
+cat("\n=== Coefficients Table ===\n")
+print(coef(s))
+
+cat("\n=== Model-Level Statistics ===\n")
+cat("R-squared:", round(s$r.squared, 4), "\n")
+cat("Adjusted R-squared:", round(s$adj.r.squared, 4), "\n")
+cat("F-statistic:", round(s$fstatistic[1], 2), "\n")
+cat("Residual Std Error:", round(s$sigma, 4), "\n")
+
+# Confidence intervals for coefficients
+cat("\n=== 95% Confidence Intervals ===\n")
+print(confint(model))
+
+# Diagnostic plot: Residuals vs Fitted
+library(ggplot2)
+diag_df <- data.frame(
+  Fitted = fitted(model),
+  Residuals = resid(model)
+)
+ggplot(diag_df, aes(x = Fitted, y = Residuals)) +
+  geom_point(size = 3, color = "#1E88E5") +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "red", size = 1) +
+  geom_smooth(method = "loess", se = FALSE, color = "#FFA726", size = 1) +
+  labs(title = "Residuals vs Fitted Values",
+       subtitle = "Check for non-linearity and heteroscedasticity",
+       x = "Fitted Values", y = "Residuals") +
+  theme_minimal(base_size = 14) +
+  theme(plot.title = element_text(face = "bold", size = 16, hjust = 0.5))
+```
 
 ## Key Takeaways
 
