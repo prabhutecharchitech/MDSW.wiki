@@ -50,3 +50,11 @@ When to avoid MAPE: Any time the target series contains zeros or near-zeros (cou
 1. - Comparing across products or series of different scales (retail sales across SKUs, forecast accuracy across geographies): use MAPE — but only when no actuals are near zero.
 1. - Actuals can be zero (count data, sparse demand): avoid MAPE. Use MAE or MASE instead.
 1. - Training a model: MSE (RMSE without the root) is preferred as a loss function because it is differentiable everywhere and its gradient is smooth. MAE's gradient is constant (not smooth at 0), making it harder to optimize.
+
+
+<H3>Common Mistakes to Avoid</H3>
+
+- Reporting only RMSE. RMSE is sensitive to outliers. If your test set has a few extreme observations, RMSE overstates typical model error. Always report MAE alongside RMSE. For guidance on assessing model fit more broadly, read our blog on [how to interpret regression output](https://metricgate.com/blogs/how-to-interpret-regression-output/).
+- Using MAPE with near-zero actuals. Even a handful of near-zero observations can render MAPE meaningless or infinite. Check the distribution of actuals before computing MAPE.
+- Comparing models trained on different error functions. A model trained on MAE loss and one trained on MSE loss optimize for different things. Evaluate both on the same holdout metric.
+- Ignoring scale when comparing models across datasets. An RMSE of 10 is excellent if the target ranges from 0 to 10,000, but terrible if it ranges from 0 to 20. Normalize or use MAPE for cross-dataset comparisons.
