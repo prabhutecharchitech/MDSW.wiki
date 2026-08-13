@@ -23,7 +23,7 @@ RMSE vs MSE: Mean Square Error (MSE) is simply RMSE without the square root: MSE
 
 MAPE divides each absolute error by the actual value before averaging. This makes MAPE scale-independent — a percentage that can be compared across series with different magnitudes. A MAPE of 5% means predictions are, on average, within 5% of the actual values.
 
-    "MAPE is the most commonly reported forecast accuracy metric in business settings because it is immediately understandable as a percentage error. But it has serious statistical flaws that are often overlooked." 
+- "MAPE is the most commonly reported forecast accuracy metric in business settings because it is immediately understandable as a percentage error. But it has serious statistical flaws that are often overlooked." 
 
 <H3> Relationship Between RMSE and MAE </H3>
 
