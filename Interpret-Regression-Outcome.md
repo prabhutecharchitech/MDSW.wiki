@@ -17,7 +17,7 @@ The heart of any regression output is the **coefficients table**. Each row repre
 ### The t-Value Formula
 
 Each coefficient's t-value is calculated as:
-$$t=β^jSE(β^j)t=SE(β^​j​)β^​j$$
+$$ t=β^jSE(β^j)t = \\frac{\\hat{\\beta}\_j}{\\text{SE}(\\hat{\\beta}\_j)}t=SE(β^​j​)β^​j​​ $$
 A large absolute t-value pushes the p-value toward zero, strengthening evidence against the null hypothesis that the coefficient equals zero. If you are comparing coefficients between models, the [adjusted R-squared documentation](/docs/adjusted-r-squared/) explains how penalizing for extra predictors keeps model comparison fair.
 
 ## Understanding R-Squared and Adjusted R-Squared
