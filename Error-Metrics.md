@@ -8,12 +8,12 @@ MSE | Squared units | No — hard to interpret | No
 
 
 <H3>Mean Absolute Error (MAE)</H3>
-<img width="585" height="138" alt="image" src="https://github.com/user-attachments/assets/58e5cd49-863f-4b49-9205-e44820912f06" />
+<img width="516" height="87" alt="image" src="https://github.com/user-attachments/assets/5b6d6ca3-e0d3-4026-a21e-d65c32fb1a05" />
 
 MAE is the average of the absolute deviations between predictions and actuals. Each error contributes linearly to the total — a prediction that is off by 20 units contributes exactly twice as much as one off by 10 units. MAE is measured in the same units as the target variable, making it directly interpretable. 
 
 <H3>Root Mean Square Error (RMSE)</H3>
-<img width="687" height="164" alt="image" src="https://github.com/user-attachments/assets/3af7f41b-30a6-4e8d-a85b-7e0d498ec4d6" />​
+<img width="620" height="100" alt="image" src="https://github.com/user-attachments/assets/6fddf6f3-de95-4321-8e5f-0dfe7b3070cc" />
 
 RMSE first squares each error, averages the squares, then takes the square root. The squaring step means large errors are penalized quadratically rather than linearly. A prediction off by 20 units contributes four times as much to RMSE as one off by 10 units. RMSE is also in the same units as the target variable, but it is always ≥ MAE for the same dataset.
 RMSE vs MSE: Mean Square Error (MSE) is simply RMSE without the square root: MSE=1n∑i=1n(yi−y^i)2MSE=n1​∑i=1n​(yi​−y^​i​)2. MSE is mathematically convenient for optimization and gradient computation, but is in squared units, making it hard to interpret directly. RMSE is MSE brought back to the original scale. 
