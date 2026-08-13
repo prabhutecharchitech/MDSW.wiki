@@ -7,7 +7,7 @@ MAPE | Percentage (%) | Yes — as % of actual | Yes (scale-free)
 MSE | Squared units | No — hard to interpret | No
 
 
-Relationship Between RMSE and MAE
+## Relationship Between RMSE and MAE
 
 RMSE ≥ MAE always. The ratio RMSE / MAE reveals how much outliers are driving the error:
 
