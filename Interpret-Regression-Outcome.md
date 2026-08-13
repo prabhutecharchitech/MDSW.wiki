@@ -1,5 +1,5 @@
 
-<img width="501" height="334" alt="image" src="https://github.com/user-attachments/assets/05dbe82a-e3a5-4379-9d9e-5e15b9b14914" />
+<img width="1001" height="668" alt="image" src="https://github.com/user-attachments/assets/32aaa5b9-15d4-4bc1-a9aa-88cb9a2d482d" />
 
 Running a linear regression in R is straightforward. Type `lm()`, hit enter, and you get a wall of numbers. But what do those numbers actually *mean*? Whether you are fitting a [simple linear regression](/docs/simple-linear-regression/) with one predictor or a model with several variables, understanding the output is where the real analysis begins.
 
