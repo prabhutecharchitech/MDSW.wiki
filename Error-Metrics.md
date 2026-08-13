@@ -34,7 +34,7 @@ RMSE ≥ MAE always. The ratio RMSE / MAE reveals how much outliers are driving 
 
 This ratio is a quick diagnostic. If you report both RMSE and MAE, the ratio tells your audience whether the model has a systematic accuracy problem (high MAE) or an outlier problem (high RMSE / MAE). 
 
-MAPE: Powerful but Fragile
+<H3> MAPE: Powerful but Fragile </H3>
 
 MAPE's appeal is its interpretability as a percentage. But it has three critical failure modes:
 
