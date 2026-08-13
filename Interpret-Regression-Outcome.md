@@ -1,3 +1,6 @@
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/e5aa3548-3375-4ea5-932a-41bc50ba78a7" />
+
 Running a linear regression in R is straightforward. Type `lm()`, hit enter, and you get a wall of numbers. But what do those numbers actually *mean*? Whether you are fitting a [simple linear regression](/docs/simple-linear-regression/) with one predictor or a model with several variables, understanding the output is where the real analysis begins.
 
 In this guide we will walk through every line of R's `summary(lm())` output: the coefficient estimates, standard errors, t-values, p-values, R-squared, adjusted R-squared, the F-statistic, and the residual standard error. By the end you will be able to read any regression table with confidence and explain the results to a non-technical audience.
@@ -15,7 +18,7 @@ The heart of any regression output is the **coefficients table**. Each row repre
 
 Each coefficient's t-value is calculated as:
 
-t=β^jSE(β^j)t = \\frac{\\hat{\\beta}\_j}{\\text{SE}(\\hat{\\beta}\_j)}t=SE(β^​j​)β^​j​​
+t=SE(β^​j​)β^​j​​
 
 A large absolute t-value pushes the p-value toward zero, strengthening evidence against the null hypothesis that the coefficient equals zero. If you are comparing coefficients between models, the [adjusted R-squared documentation](/docs/adjusted-r-squared/) explains how penalizing for extra predictors keeps model comparison fair.
 
