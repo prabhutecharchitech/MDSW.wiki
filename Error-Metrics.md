@@ -46,9 +46,13 @@ When to avoid MAPE: Any time the target series contains zeros or near-zeros (cou
 
 <H3>Decision Guide: Which Metric to Use</H3>
 1. Large errors are especially costly (engineering tolerances, financial risk, safety-critical systems): use RMSE. It automatically penalizes large deviations more.
+
 2. Outliers are expected and not disproportionately harmful (demand forecasting, general regression): use MAE. It gives a robust, directly interpretable average error.
+
 3. Comparing across products or series of different scales (retail sales across SKUs, forecast accuracy across geographies): use MAPE — but only when no actuals are near zero.
+
 4. Actuals can be zero (count data, sparse demand): avoid MAPE. Use MAE or MASE instead.
+
 5. Training a model: MSE (RMSE without the root) is preferred as a loss function because it is differentiable everywhere and its gradient is smooth. MAE's gradient is constant (not smooth at 0), making it harder to optimize.
 
 
