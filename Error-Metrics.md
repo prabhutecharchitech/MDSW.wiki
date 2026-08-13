@@ -54,7 +54,7 @@ When to avoid MAPE: Any time the target series contains zeros or near-zeros (cou
 
 <H3>Common Mistakes to Avoid</H3>
 
-- Reporting only RMSE. RMSE is sensitive to outliers. If your test set has a few extreme observations, RMSE overstates typical model error. Always report MAE alongside RMSE. For guidance on assessing model fit more broadly, read our blog on [how to interpret regression output](https://metricgate.com/blogs/how-to-interpret-regression-output/).
+- Reporting only RMSE. RMSE is sensitive to outliers. If your test set has a few extreme observations, RMSE overstates typical model error. Always report MAE alongside RMSE. For guidance on assessing model fit more broadly, read our blog on [how to interpret regression output](https://github.com/prabhutecharchitech/MDSW/wiki/Interpret-Regression-Outcome).
 - Using MAPE with near-zero actuals. Even a handful of near-zero observations can render MAPE meaningless or infinite. Check the distribution of actuals before computing MAPE.
 - Comparing models trained on different error functions. A model trained on MAE loss and one trained on MSE loss optimize for different things. Evaluate both on the same holdout metric.
 - Ignoring scale when comparing models across datasets. An RMSE of 10 is excellent if the target ranges from 0 to 10,000, but terrible if it ranges from 0 to 20. Normalize or use MAPE for cross-dataset comparisons.
