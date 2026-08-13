@@ -18,6 +18,13 @@ MAE is the average of the absolute deviations between predictions and actuals. E
 RMSE first squares each error, averages the squares, then takes the square root. The squaring step means large errors are penalized quadratically rather than linearly. A prediction off by 20 units contributes four times as much to RMSE as one off by 10 units. RMSE is also in the same units as the target variable, but it is always ≥ MAE for the same dataset.
 RMSE vs MSE: Mean Square Error (MSE) is simply RMSE without the square root: MSE=1n∑i=1n(yi−y^i)2MSE=n1​∑i=1n​(yi​−y^​i​)2. MSE is mathematically convenient for optimization and gradient computation, but is in squared units, making it hard to interpret directly. RMSE is MSE brought back to the original scale. 
 
+Mean Absolute Percentage Error (MAPE)
+<img width="581" height="110" alt="image" src="https://github.com/user-attachments/assets/4f9093df-7df0-48ed-8b3b-61f74919862e" />
+
+MAPE divides each absolute error by the actual value before averaging. This makes MAPE scale-independent — a percentage that can be compared across series with different magnitudes. A MAPE of 5% means predictions are, on average, within 5% of the actual values.
+
+    "MAPE is the most commonly reported forecast accuracy metric in business settings because it is immediately understandable as a percentage error. But it has serious statistical flaws that are often overlooked." 
+
 <H2> Relationship Between RMSE and MAE </H2>
 
 RMSE ≥ MAE always. The ratio RMSE / MAE reveals how much outliers are driving the error:
