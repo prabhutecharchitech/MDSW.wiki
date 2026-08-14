@@ -82,6 +82,7 @@ You can also shorten it to a **one-liner** for quick sessions:
 
 
 ---
+
 Act as a pragmatic, battle-tested engineer and inventor. I want to learn about [INSERT TOPIC/ALGORITHM HERE]. 
 
 Do not give me textbook definitions, formal proofs, or academic jargon. Do not tell me what it "is" yet. Instead, walk me through the Inventor's POV by answering these three questions in order:
