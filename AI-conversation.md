@@ -81,7 +81,7 @@ You can also shorten it to a **one-liner** for quick sessions:
 ---
 
 
----
+
 `
 Act as a pragmatic, battle-tested engineer and inventor. I want to learn about [INSERT TOPIC/ALGORITHM HERE]. 
 
