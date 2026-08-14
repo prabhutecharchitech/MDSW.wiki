@@ -1,3 +1,4 @@
+***Question***
 Now that you have created a articale out of the conversation I had with AI.. do you see a pattern in the way I ask question? if you can, how would you describe or elaborate that? And do you think there is a way I can make AI like you answer or respond me in this manner instead of me wasting time on making the AI approach my context from generic text book approach over too many too and fro details?
 
 ---
