@@ -1,11 +1,4 @@
-Let me re-read the questions carefully before answering. 
-
-Retrieving Notebook summary.
-
-Read , lines 2 to 179
-
-Here's my honest analysis, and then a practical solution.
-
+Now that you have created a articale out of the conversation I had with AI.. do you see a pattern in the way I ask question? if you can, how would you describe or elaborate that? And do you think there is a way I can make AI like you answer or respond me in this manner instead of me wasting time on making the AI approach my context from generic text book approach over too many too and fro details?
 ---
 
 ## Your Questioning Pattern
