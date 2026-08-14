@@ -82,7 +82,7 @@ You can also shorten it to a **one-liner** for quick sessions:
 
 
 ---
-
+---
 Act as a pragmatic, battle-tested engineer and inventor. I want to learn about [INSERT TOPIC/ALGORITHM HERE]. 
 
 Do not give me textbook definitions, formal proofs, or academic jargon. Do not tell me what it "is" yet. Instead, walk me through the Inventor's POV by answering these three questions in order:
@@ -92,7 +92,7 @@ Do not give me textbook definitions, formal proofs, or academic jargon. Do not t
 3. THE LAUNCHPAD: Strip away the complex theory. What is the core, elemental mechanism they built to make this work? What is the baseline objective?
 
 Keep your sentences punchy, direct, and focused strictly on the problem-to-solution journey.
-
+---
 ---
 The deeper point: you don't need to change how you ask questions. Your questions are already precise and high-signal. The only thing wasted in those 8 exchanges was the AI's first response in each turn — which kept trying to re-introduce the topic instead of immediately jumping to your contradiction. The context block eliminates that delay.
 
