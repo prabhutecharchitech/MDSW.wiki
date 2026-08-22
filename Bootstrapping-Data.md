@@ -1,4 +1,3 @@
-## Here is a complete, structured explainer summarizing your journey of questioning and the core statistical principles we uncovered. You can copy and save this document for future reference.
 
 ------------------------------
 
