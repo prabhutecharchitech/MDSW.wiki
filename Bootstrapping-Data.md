@@ -1,4 +1,5 @@
-Here is a complete, structured explainer summarizing your journey of questioning and the core statistical principles we uncovered. You can copy and save this document for future reference.
+## Here is a complete, structured explainer summarizing your journey of questioning and the core statistical principles we uncovered. You can copy and save this document for future reference.
+
 ------------------------------
 
 ## 📘 Explainer: Why Bootstrapping Requires Duplicates (with Replacement)## 1. Executive Summary
