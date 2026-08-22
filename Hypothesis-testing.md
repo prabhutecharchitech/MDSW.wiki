@@ -1,6 +1,6 @@
 Baseline of Null Hypothesis:
 Null Hypothesis in any case is status-quo or sometimes believed to have random chance to exist or happen.
-For something to come under random category/null hypothesis, its probability must be equal to or above p-value
+For any event or phenomenon to come under such random category/null hypothesis, its probability must be equal to or above p-value
 
 ## 1. The Intuition: Legal Trial Analogy
 To understand hypothesis testing and p-values intuitively, think of a criminal court trial.
