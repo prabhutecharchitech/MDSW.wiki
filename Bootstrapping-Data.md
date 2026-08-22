@@ -1,4 +1,5 @@
 Here is a complete, structured explainer summarizing your journey of questioning and the core statistical principles we uncovered. You can copy and save this document for future reference.
+
 ------------------------------
 ## 📘 Explainer: Why Bootstrapping Requires Duplicates (with Replacement)## 1. Executive Summary
 When analyzing data or training models (like linear regression), we often need to know how reliable our results are. Bootstrapping is a resampling technique that simulates drawing new samples from a population by randomly picking numbers from our original dataset with replacement.
