@@ -1,5 +1,6 @@
 Welcome to the MDSW wiki!
 
+**Question** Why are we interested in Data?
 Data has patterns, usually!
 
 Patterns can be modeled
