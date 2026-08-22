@@ -20,5 +20,5 @@ Let us first quickly comprehend why we are here trying to learn something about 
 I don't know who is George, but it was a quote shared by my tutor, and I used it and credited the person along with it.
 But it rings a bell, I interpret it this way: `In Data Science we never expect perfection. but we want to be as close as possible to it.`
 
-Also there is no perfection in nature.. everything is a probability. Starting from amount of salt we add to coffee, to accuracy of a missile.
-This is also a good reason why -*humans are always needed*- even when there is progress in AI. Because AI is never perfect.. we need to choosee which of their models are right or wrong when situation evolves.
+Also there is no perfection in nature.. everything is a probability. Starting from amount of sugar we add to coffee, to accuracy of a missile.
+This is also a good reason why -*humans are always needed*- even when there is progress in AI. Because AI is never perfect.. we need to choose which of their models are right or wrong when situation evolves.
