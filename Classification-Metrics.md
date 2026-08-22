@@ -88,4 +88,4 @@ But if we try to ensure that tub does not have any non-fish creatures then numbe
 
 **Sensitivity**: _Select almost all available positives_ - (**SENSITIVE** to any traits of positive)
 
-**Specificity**: _Reject almost all available negatives_ - (Reject **SPECIFIC** negatives)
+**Specificity**: _Reject almost all available negatives_ - (**SPECIFIC**LY reject negatives)
