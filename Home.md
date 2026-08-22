@@ -11,7 +11,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Question:** So patterns help us in extracting absolute truth?  
 **Theory:** But models never reflect reality in absolute sense
 
-**"All models are wrong, but some are useful"**
+**"All models are wrong, but some are useful"**  
 				- George E.P. Box
 
 I don't know who is George, but it was a quote shared by my tutor, and I used it and credited the person along with it.
