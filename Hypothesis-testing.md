@@ -74,9 +74,3 @@ In the Dickey-Fuller test, we use this exact logic:
 * If your test yields a p-value of 0.02: If the data were truly a random walk, there is only a 2% chance you would see a pattern this stable. Because 0.02 is less than 0.05, you reject $H_0$ and conclude your data is stationary.
 
 ------------------------------
-If you want, tell me:
-
-* Would you like to look at a Type I vs. Type II error (false positives vs. false negatives)?
-* Are you designing an experiment or test right now where you need to choose a significance level?
-
-
