@@ -12,7 +12,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Answer** It can help in interpreting, decision making and automating the phenomenon we are trying to model or predict or understand
 
 **Question:** So patterns help us in extracting absolute truth behind all phenomenons?  
-**Theory:** No. models never reflect reality in absolute sense, they are helpful when they can be made to be close to the truth
+**Theory:** No. models never reflect reality in absolute sense. But, they can be helpful if they can be tuned to be as close to the truth
 
 **"All models are wrong, but some are useful"**  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- George E.P. Box
