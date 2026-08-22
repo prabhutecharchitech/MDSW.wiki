@@ -8,8 +8,11 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Question:** Ok, why patterns matter?  
 **Opinion:** Patterns can be modeled
 
-**Question:** So patterns help us in extracting absolute truth?  
-**Theory:** But models never reflect reality in absolute sense
+**Question:** Why we want to model?
+**Answer** It can help in interpreting, decision making and automating the phenomenon we are trying to model or predict or understand
+
+**Question:** So patterns help us in extracting absolute truth behind all phenomenons?  
+**Theory:** No. models never reflect reality in absolute sense, they are helpful when they can be made to be close to the truth
 
 **"All models are wrong, but some are useful"**  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- George E.P. Box
