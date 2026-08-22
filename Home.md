@@ -11,7 +11,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Question:** Why we want to model?  
 **Answer** It can help in interpreting, decision making and automating the phenomenon we are trying to model or predict or understand
 
-**Question:** So, patterns help us in extracting absolute truth behind any phenomenons?  
+**Question:** So, patterns help us in extracting absolute truth behind any phenomenon?  
 **Theory:** No. models never reflect reality in absolute sense. But, they can be helpful if they can be tuned to be as close to the truth
 
 **"All models are wrong, but some are useful"**  
