@@ -5,7 +5,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Question:** Why are we interested in Data?  
 **Opinion:** Data has patterns, usually!
 
-**Question:** Ok, why we patterns matter?  
+**Question:** Ok, why patterns matter?  
 **Opinion:** Patterns can be modeled
 
 **Question:** So patterns help us in extracting absolute truth?  
