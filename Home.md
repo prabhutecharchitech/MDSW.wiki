@@ -1,7 +1,9 @@
-Welcome to the MDSW wiki!
+### Welcome to the MDSW wiki!
 
-**Question** Why are we interested in Data?
-Data has patterns, usually!
+Let us first why we are here trying to learn something about data. What is the best way to start it if nit by questioning?
+
+**Question:** Why are we interested in Data?
+**Opinion:** Data has patterns, usually!
 
 Patterns can be modeled
 
