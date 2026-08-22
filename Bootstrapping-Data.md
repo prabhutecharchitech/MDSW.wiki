@@ -29,7 +29,7 @@ This document explains why we must allow duplicate values to repeat in bootstrap
    * The "Known Set" View (Practical): Once you generate a specific bootstrap sample and look at it, it will contain random duplicates and omissions. Therefore, its calculated mean will be approximately equal (varying slightly) to the original mean.
 
 ------------------------------
-## 3. Visualizing the Mechanics
+## Visualizing the Mechanics
 Let's look at your original dataset: [12, 23, 34, 43, 45, 17, 63, 33, 76, 22] (Original Mean = 36.8)
 ## ❌ The "Shrunk" Method (Incorrect)
 If a random draw misses some values and you delete the duplicates:
@@ -46,7 +46,7 @@ Sampling with replacement keeps the size constant:
 * Result: The mean is 36.7. The probability weight of 45 balances out the missing 17.
 
 ------------------------------
-## 4. Summary of Key Concepts to Remember
+## Summary of Key Concepts to Remember
 
 * With Replacement: The defining rule of bootstrapping. It allows a data point to be picked multiple times.
 * Statistical Sensitivity: In this context, "sensitivity" does not mean classification metrics (True Positive Rate). It means variance—how sensitive/volatile your model's parameters are to small changes in the underlying data.
