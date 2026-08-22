@@ -1,6 +1,6 @@
 ### Welcome to the MDSW wiki!
 
-Let us first quickly comprehend why we are here trying to learn something about data. What is the best way to start it if nit by questioning?
+Let us first quickly comprehend why we are here trying to learn something about data. What is the best way to start it if not by questioning? That helps to get some heuristics.
 
 **Question:** Why are we interested in Data?  
 **Opinion:** Data has patterns, usually!
