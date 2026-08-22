@@ -1,4 +1,4 @@
-Baseline of Null Hypothesis:
+### Baseline of Null Hypothesis:
 Null Hypothesis in any case is status-quo or sometimes believed to have random chance to exist or happen.
 For any event or phenomenon to come under such random category/null hypothesis, its probability must be equal to or above p-value
 
