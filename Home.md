@@ -12,7 +12,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Theory:** But models never reflect reality in absolute sense
 
 **"All models are wrong, but some are useful"**  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- George E.P. Box
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- George E.P. Box
 
 I don't know who is George, but it was a quote shared by my tutor, and I used it and credited the person along with it.
 But it rings a bell, I interpret it this way: `In Data Science we never expect perfection. but we want to be as close as possible to it.`
