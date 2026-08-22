@@ -2,17 +2,14 @@
 
 Let us first quickly comprehend why we are here trying to learn something about data. What is the best way to start it if nit by questioning?
 
-**Question:** Why are we interested in Data?
-
+**Question:** Why are we interested in Data?  
 **Opinion:** Data has patterns, usually!
 
-**Question:** Ok, why we patterns matter?
-
+**Question:** Ok, why we patterns matter?  
 **Opinion:** Patterns can be modeled
 
-**Question:** So patterns help us in extracting absolute truth?
-
-**Opinion:** But models never reflect reality in absolute sense
+**Question:** So patterns help us in extracting absolute truth?  
+**Theory:** But models never reflect reality in absolute sense
 
 **"All models are wrong, but some are useful"**
 				- George E.P. Box
