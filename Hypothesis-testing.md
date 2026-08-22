@@ -22,7 +22,7 @@ This is the assumption that nothing special is happening.
 This is the statement you actually want to prove. It states that there is a real effect or difference.
 
 * Analogy: "The defendant is guilty."
-
+```
        [ Start with Null Hypothesis (H₀) ]
                  |
          [ Gather Evidence ]
@@ -35,7 +35,7 @@ This is the statement you actually want to prove. It states that there is a real
             v         v
    [ Reject H₀ ]     [ Fail to Reject H₀ ]
    (Guilty! Real)    (Innocent! Not enough proof)
-
+```
 ------------------------------
 ## 3. What is a p-value?
 The p-value (probability value) is the metric used to weigh the evidence.
