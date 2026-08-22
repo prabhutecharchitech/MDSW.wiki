@@ -8,7 +8,7 @@ Let us first quickly comprehend why we are here trying to learn something about 
 **Question:** Ok, why patterns matter?  
 **Opinion:** Patterns can be modeled
 
-**Question:** Why we want to model?
+**Question:** Why we want to model?  
 **Answer** It can help in interpreting, decision making and automating the phenomenon we are trying to model or predict or understand
 
 **Question:** So, patterns help us in extracting absolute truth behind any phenomenons?  
