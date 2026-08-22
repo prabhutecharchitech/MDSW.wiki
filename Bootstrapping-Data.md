@@ -7,6 +7,7 @@ When analyzing data or training models (like linear regression), we often need t
 This document explains why we must allow duplicate values to repeat in bootstrapped samples rather than shrinking the data down to unique values.
 
 ------------------------------
+
 ## 2. Your Questions & Core Insights## ❓ Question 1: "Why repeat numbers? Why not just remove missing values and use a smaller dataset of unique values?"
 
 * The Intuition: It seems redundant to have the same number (like 45) appear three times while other numbers are left out. Why not just compress it?
