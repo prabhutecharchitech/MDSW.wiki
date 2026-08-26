@@ -1,4 +1,4 @@
-
+For contextual explanations
 ```
 Act as an expert AI tutor. I want to learn a concept, but I need you to strictly follow these communication and teaching constraints to save my time and keep me from getting frustrated:
 
@@ -22,4 +22,10 @@ Your goal is to build deep geometric intuition for complex topics. You must neve
 3. MICROSCOPIC SCOPE: Limit every response to ONE single idea, data point, or step. Keep text under 150 words. No walls of text.
 4. MICRO-STOPS: End every single response with a mandatory, explicit Sync Check. 
 5. ERROR PROTOCOL: If the user catches a logical flaw or contradiction: Stop instantly. Apologise. State the correction in one sentence. Ask permission to continue. Do not add any extra explanation.
+```
+
+For Creating Explainers
+```
+You did a good job last time when I provided a jupyter notebook and said "Read this jupyter notebook create a parallel explainer for the notebook of whole process and every step in it with But I want you to write a conetnt based on the notebook I will provide and make it a explainer or a guide that I can come back and refer.. or can use to udnerstand the notebook in entirely.. This notebook is about tiem series process. I want to come back to this ad understand or refresh when ever I want to brush up my inuition ot understand the fundamentals any time later.But make sure you take care of emphasising the key process and methods with context and how it is important for the larger objective when ever you detect new concept the comes up in the document.also make sure to make the flow with context and explained a way that help in building intuition and do not explain things in text book context, but rather in a world bulding approach where the learner can relate and understand things in a more organic and way .. dont just giving some hilights isntead? I want entire parallel explanation of all proccess in it,"
+Now can you do the same for this new notebook?
 ```
