@@ -35,3 +35,11 @@ If you want to run the calculation for a full layer, let me know:
 * Whether you want to include the bias terms in the total parameter count
 
 
+
+No worries at all! That makes perfect sense. When calculating the total parameters for the entire next layer, your intuition was on the right track, but the exact math needs a small adjustment.
+The total number of parameters in a convolutional layer depends on the size of one filter, the number of filters, and the biases.
+Here is the correct formula:
+## 📐 The Total Parameter Formula
+$$\text{Total Parameters} = (\text{Filter Pixel Count} \times \text{Channels} \times \text{Filter Count}) + \text{Filter Count}$$ 
+Or written more simply:
+$$\text{Total Parameters} = (\text{Size of 1 Filter} + 1) \times \text{Filter Count}$$ 
