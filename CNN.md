@@ -34,9 +34,8 @@ If you want to run the calculation for a full layer, let me know:
 * The number of filters ($c_{out}$) in the layer
 * Whether you want to include the bias terms in the total parameter count
 
+## Parameter Per Neuron:
 
-
-No worries at all! That makes perfect sense. When calculating the total parameters for the entire next layer, your intuition was on the right track, but the exact math needs a small adjustment.
 The total number of parameters in a convolutional layer depends on the size of one filter, the number of filters, and the biases.
 Here is the correct formula:
 ## 📐 The Total Parameter Formula
