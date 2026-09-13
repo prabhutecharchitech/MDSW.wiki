@@ -41,12 +41,10 @@ The number of inputs going into a single neuron is exactly equal to the size of 
 Here is the correct formula breakdown:
 ## 📐 The Correct Formula
 $$\text{Number of inputs to a single neuron} = (\text{Filter Pixel Count} \times \text{Channels}) + 1 \text{ (bias)}$$ 
-
-* 
+ 
 * Filter Pixel Count = Filter Height $\times$ Filter Width ($f_h \times f_w$)
 * Channels = Number of input channels ($c_{in}$)
-* + 1 = The single bias term added to that neuron [1] 
-* 
+* + 1 = The single bias term added to that neuron [1]  
 
 ------------------------------
 
