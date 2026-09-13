@@ -2,7 +2,9 @@ In a Convolutional Neural Network (CNN), a single filter's complete size is dete
 Here is exactly how it breaks down:
 ## 🧱 The Shape of a CNN Filter
 A filter is not just a 2D grid; it is a 3D block. Its full shape is defined as:
-$$\text{Filter Size} = f_h \times f_w \times c_{in}$$ 
+$$
+\text{Filter Size} = f_h \times f_w \times c_{in}
+$$ 
 
 * $f_h$: Filter height (spatial resolution)
 * $f_w$: Filter width (spatial resolution)
