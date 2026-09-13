@@ -1,4 +1,4 @@
-Yes, you are correct. In a Convolutional Neural Network (CNN), a single filter's complete size is determined by its spatial resolution multiplied by the number of input channels.
+In a Convolutional Neural Network (CNN), a single filter's complete size is determined by its spatial resolution multiplied by the number of input channels.
 Here is exactly how it breaks down:
 ## 🧱 The Shape of a CNN Filter
 A filter is not just a 2D grid; it is a 3D block. Its full shape is defined as:
