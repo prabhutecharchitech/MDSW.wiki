@@ -36,6 +36,20 @@ If you want to run the calculation for a full layer, let me know:
 
 ## Parameter Per Neuron:
 
+
+The number of inputs going into a single neuron is exactly equal to the size of one single filter (plus 1 if you count the bias term). It does not depend on the total number of filters in the layer. [1] 
+Here is the correct formula breakdown:
+## 📐 The Correct Formula
+$$\text{Number of inputs to a single neuron} = (\text{Filter Pixel Count} \times \text{Channels}) + 1 \text{ (bias)}$$ 
+
+* 
+* Filter Pixel Count = Filter Height $\times$ Filter Width ($f_h \times f_w$)
+* Channels = Number of input channels ($c_{in}$)
+* + 1 = The single bias term added to that neuron [1] 
+* 
+
+------------------------------
+
 The total number of parameters in a convolutional layer depends on the size of one filter, the number of filters, and the biases.
 Here is the correct formula:
 ## 📐 The Total Parameter Formula
