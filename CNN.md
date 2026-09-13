@@ -13,7 +13,7 @@ $$
 * $f_w$: Filter width (spatial resolution)
 * $c_{in}$ : Number of channels in the input layer
 
-NOTE: **Although filter is configured as square with its side value(by user), the depth/channel of the input image determines the third dimension of the filter. Or in other words the 2D filter gets multiplied by number of channels.** 
+NOTE: **Although filter is configured as square with its side value(by user), the depth/channel of the input image determines the third dimension of the filter. Or in other words the 2D filter gets multiplied by number of channels.** As explained in this following rule.
 
 ## 💡 Key Rules to Remember
 
