@@ -13,6 +13,8 @@ $$
 * $f_w$: Filter width (spatial resolution)
 * $c_{in}$ : Number of channels in the input layer
 
+NOTE: although filter is configured as square with its side value by user, the depth or channel of the input image determines the third dimension of the filter.
+
 ## 💡 Key Rules to Remember
 
 * Channel Matching: The number of channels in a filter must always match the number of channels in the input data it is looking at. For example, if you are processing a standard RGB image, the input has 3 channels. Therefore, every single filter in that layer will automatically have a depth of 3 channels.
