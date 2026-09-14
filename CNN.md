@@ -77,6 +77,5 @@ Instead of feeding the heavy 256 channels directly into the 5x5 filter, GoogLeNe
    3. The New Math: 128 × (1 × 1 × 256) + 128 × (5 × 5 × 32) = 32,768 + 102,400 = 135,168 operations.
 
 By pooling information across channels first, you achieve a massive reduction in parameters and computation while still allowing the larger 5x5 filter to do its job of detecting complex spatial patterns.
-If you want, we can map out a step-by-step mathematical comparison of an Inception module with and without 1x1 filters, or we can look at how 1x1 filters add non-linearity to the network. Which direction would you like to explore?
 
 
