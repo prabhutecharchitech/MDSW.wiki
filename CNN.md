@@ -63,13 +63,13 @@ $$\text{Total Parameters} = (\text{Size of 1 Filter} + 1) \times \text{Filter Co
 The primary purpose of the 1x1 filter in GoogLeNet (the Inception architecture) is channel reduction to cut down on computation, not to completely replace larger filters.
 Larger filters like 3x3 and 5x5 are still absolutely necessary to capture spatial features (like edges, shapes, and textures) across a broader area of the image. A 1x1 filter cannot look at surrounding pixels, so it cannot capture spatial context on its own.
 Here is a breakdown of how they work together:
-## The "Inception" Problem
+### The "Inception" Problem
 In a standard convolutional layer, if you want to look at a 256-channel feature map and apply 128 different 5x5 filters, the math looks like this:
 
 * 128 × (5 × 5 × 256) = 819,200 operations per pixel location.
 This quickly becomes too expensive to compute.
 
-## The 1x1 Solution
+### The 1x1 Solution
 Instead of feeding the heavy 256 channels directly into the 5x5 filter, GoogLeNet places a 1x1 filter right before it to act as a bottleneck:
 
    1. Reduce Channels First: A 1x1 filter reduces the 256 channels down to, say, 32 channels.
