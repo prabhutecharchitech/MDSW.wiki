@@ -46,7 +46,6 @@ $$\text{Number of inputs to a single neuron} = (\text{Filter Pixel Count} \times
 * Channels = Number of input channels ($c_{in}$)
 * +1 = The single bias term added to that neuron [1]  
 
-------------------------------
 
 The total number of parameters in a convolutional layer depends on the size of one filter, the number of filters, and the biases.
 Here is the correct formula:
