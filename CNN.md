@@ -58,7 +58,7 @@ $$\text{Total Parameters} = (\text{Size of 1 Filter} + 1) \times \text{Filter Co
 
 --------------------------------
 
-## Purpose of 1x1 filters in extracting context extraction 
+## Use of 1x1 filters in accommodating larger context extraction 
 
 The primary purpose of the 1x1 filter in GoogLeNet (the Inception architecture) is channel reduction to cut down on computation, not to completely replace larger filters.
 Larger filters like 3x3 and 5x5 are still absolutely necessary to capture spatial features (like edges, shapes, and textures) across a broader area of the image. A 1x1 filter cannot look at surrounding pixels, so it cannot capture spatial context on its own.
