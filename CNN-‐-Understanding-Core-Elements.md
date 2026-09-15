@@ -77,4 +77,44 @@ Instead of feeding the heavy 256 channels directly into the 5x5 filter, GoogLeNe
 
 By pooling information across channels first, you achieve a massive reduction in parameters and computation while still allowing the larger 5x5 filter to do its job of detecting complex spatial patterns.
 
+------------------------------------------
+
+## Post Convolution Aspects:
+
+### Conv block flow
+
+Convolution $\rightarrow$ ReLU $\rightarrow$ MaxPooling.
+
+### Maxpooling
+
+MaxPooling is used after ReLU, not in place of it. They serve completely different purposes in a neural network.
+A direct comparison of how they work together in a standard pipeline: 
+
+Convolution $\rightarrow$ ReLU $\rightarrow$ MaxPooling.
+
+
+
+## 🧱 The Roles of ReLU vs. MaxPooling
+
+* ReLU (Activation): Adds non-linearity to the network. It changes all negative pixel values to zero ($f(x) = \max(0, x)$). It does not change the resolution or size of the image.
+* MaxPooling (Downsampling): Reduces the spatial resolution (width and height) of the feature map. It does not change the values themselves; it just selects the largest value in a window.
+
+------------------------------
+## 📐 Does MaxPooling reduce resolution like a filter?
+Yes, it reduces resolution, and it uses a sliding window just like a filter. However, there is one massive difference: it has no learnable weights.
+
+| Feature | Convolutional Filter | MaxPooling |
+|---|---|---|
+| Sliding Window? | Yes | Yes |
+| Reduces Resolution? | Only if stride > 1 or no padding | Yes (almost always, usually by half) |
+| Operation | Multiplies inputs by learned weights | Extracts the maximum value in the window |
+| Purpose | Extracts features (edges, shapes) | Reduces size, saves memory, grants translation invariance |
+
+## 🔄 Why MaxPool comes after ReLU
+
+   1. Convolution identifies features.
+   2. ReLU activates only the strongly present features (keeps positive signals, discards negative noise).
+   3. MaxPool looks at the activated features and says: "Where is the strongest feature in this small area?" It picks the maximum value and discards the rest, shrinking the image size for the next layer.
+
+Would you like to see a numerical example showing how a 4x4 matrix shrinks to a 2x2 matrix using MaxPooling, or do you want to explore translation invariance?
 
