@@ -116,3 +116,18 @@ Yes, it reduces resolution, and it uses a sliding window just like a filter. How
    2. ReLU activates only the strongly present features (keeps positive signals, discards negative noise).
    3. MaxPool looks at the activated features and says: "Where is the strongest feature in this small area?" It picks the maximum value and discards the rest, shrinking the image size for the next layer.
 
+---------------------------------
+### Is Maxpooling similar to Filter with same window size?
+
+No, MaxPooling with 'same' padding still reduces resolution because it uses a stride greater than 1.
+While it is a common point of confusion, padding alone does not determine the final resolution; the stride (how many pixels the window jumps) does.
+## Why 'same' padding doesn't stop downsampling in MaxPool
+In standard Convolutional layers, we usually use a stride of 1 and 'same' padding, which preserves the resolution.
+However, standard MaxPooling is explicitly designed to downsample, so it defaults to a stride equal to the pool size (usually a 2x2 window with a stride of 2).
+Here is how the math handles the output size for 'same' padding:
+$$\text{Output Size} = \lceil \frac{\text{Input Size}}{\text{Stride}} \rceil$$ 
+
+All 'same' padding does in MaxPooling is add zeros at the outer edge if the image dimensions are odd numbers so the window has a complete boundary to read.
+
+## What if you force Stride = 1? 
+Serves no known purpose
