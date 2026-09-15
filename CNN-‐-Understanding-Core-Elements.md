@@ -125,7 +125,9 @@ While it is a common point of confusion, padding alone does not determine the fi
 In standard Convolutional layers, we usually use a stride of 1 and 'same' padding, which preserves the resolution.
 However, standard MaxPooling is explicitly designed to downsample, so it defaults to a stride equal to the pool size (usually a 2x2 window with a stride of 2).
 Here is how the math handles the output size for 'same' padding:
-$$\text{Output Size} = \lceil \frac{\text{Input Size}}{\text{Stride}} \rceil$$ 
+$$
+\text{Output Size} = \lceil \frac{\text{Input Size}}{\text{Stride}} \rceil
+$$ 
 
 All 'same' padding does in MaxPooling is add zeros at the outer edge if the image dimensions are odd numbers so the window has a complete boundary to read.
 
