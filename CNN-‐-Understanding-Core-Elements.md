@@ -124,7 +124,7 @@ While it is a common point of confusion, padding alone does not determine the fi
 ## Why 'same' padding doesn't stop downsampling in MaxPool
 In standard Convolutional layers, we usually use a stride of 1 and 'same' padding, which preserves the resolution.
 However, standard MaxPooling is explicitly designed to downsample, so it defaults to a stride equal to the pool size (usually a 2x2 window with a stride of 2).
-Here is how the math handles the output size for 'same' padding:
+The output size for 'same' padding is given by:
 
 
 $$
