@@ -117,9 +117,9 @@ Yes, it reduces resolution, and it uses a sliding window just like a filter. How
    3. MaxPool looks at the activated features and says: "Where is the strongest feature in this small area?" It picks the maximum value and discards the rest, shrinking the image size for the next layer.
 
 ---------------------------------
-### Is Maxpooling similar to Filter with same window size?
+### Is Maxpooling similar to Filter with equal window size?
 
-No, MaxPooling with 'same' padding still reduces resolution because it uses a stride greater than 1.
+No, MaxPooling is not same a conv filter of equal size and with 'same' padding. It still reduces resolution because it uses a stride greater than 1.
 While it is a common point of confusion, padding alone does not determine the final resolution; the stride (how many pixels the window jumps) does.
 ## Why 'same' padding doesn't stop downsampling in MaxPool
 In standard Convolutional layers, we usually use a stride of 1 and 'same' padding, which preserves the resolution.
