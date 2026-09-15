@@ -116,5 +116,3 @@ Yes, it reduces resolution, and it uses a sliding window just like a filter. How
    2. ReLU activates only the strongly present features (keeps positive signals, discards negative noise).
    3. MaxPool looks at the activated features and says: "Where is the strongest feature in this small area?" It picks the maximum value and discards the rest, shrinking the image size for the next layer.
 
-Would you like to see a numerical example showing how a 4x4 matrix shrinks to a 2x2 matrix using MaxPooling, or do you want to explore translation invariance?
-
