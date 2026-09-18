@@ -27,7 +27,18 @@ Here is the breakdown:
    2. The $(1-\beta)$ component controls that force: It throttles or gates how much of that new pushing force is allowed to alter the current state at this specific moment.
    3. The $\beta$ component damps the velocity directly: It continuously degrades the accumulated history ($v_{t-1}$), ensuring old momentum drains away so the system doesn't spiral out of control.
 
+## Hyperparameter boundary
 
+The momentum hyperparameter $\beta$ ranges from 0 to 1, strictly defined as the semi-open interval $[0, 1)$. In practical machine learning applications, $\beta$ is almost always set between 0.8 and 0.99. The standard industry default is 0.9.
+## Why the boundaries matter:
+
+* At $\beta = 0$: The algorithm completely ignores past history. It behaves exactly like vanilla gradient descent.
+* At (0 < $\beta$ < 1): The velocity acts as an exponentially weighted moving average. It effectively averages the last $\frac{1}{1-\beta}$ steps of gradients.
+* At $\beta = 0.9$: The optimizer remembers roughly the last 10 steps of gradient history.
+* At $\beta = 0.99$: The optimizer remembers roughly the last 100 steps, creating massive inertia.
+* At $\beta \ge 1$: The velocity vector never decays. Gradients accumulate infinitely and the system diverges or explodes.
+
+Would you like to see how changing $\beta$ affects convergence speed, or do you want to look at the formula for Nesterov momentum next?
 
 ------------------------------
 ## Key Advantages over Vanilla Gradient Descent
@@ -77,19 +88,6 @@ I can provide a tailored code snippet or mathematical proof to help you implemen
 ----------------------------------------------------------
 
 
-The momentum hyperparameter $\beta$ ranges from 0 to 1, strictly defined as the semi-open interval $[0, 1)$. In practical machine learning applications, $\beta$ is almost always set between 0.8 and 0.99. The standard industry default is 0.9.
-## Why the boundaries matter:
-
-* At $\beta = 0$: The algorithm completely ignores past history. It behaves exactly like vanilla gradient descent.
-* At (0 < $\beta$ < 1): The velocity acts as an exponentially weighted moving average. It effectively averages the last $\frac{1}{1-\beta}$ steps of gradients.
-* At $\beta = 0.9$: The optimizer remembers roughly the last 10 steps of gradient history.
-* At $\beta = 0.99$: The optimizer remembers roughly the last 100 steps, creating massive inertia.
-* At $\beta \ge 1$: The velocity vector never decays. Gradients accumulate infinitely and the system diverges or explodes.
-
-Would you like to see how changing $\beta$ affects convergence speed, or do you want to look at the formula for Nesterov momentum next?
-
-
------------------------------------------------------
 
 
 
