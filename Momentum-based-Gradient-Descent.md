@@ -38,8 +38,6 @@ The momentum hyperparameter $\beta$ ranges from 0 to 1, strictly defined as the 
 * At $\beta = 0.99$: The optimizer remembers roughly the last 100 steps, creating massive inertia.
 * At $\beta \ge 1$: The velocity vector never decays. Gradients accumulate infinitely and the system diverges or explodes.
 
-Would you like to see how changing $\beta$ affects convergence speed, or do you want to look at the formula for Nesterov momentum next?
-
 ------------------------------
 ## Key Advantages over Vanilla Gradient Descent
 
@@ -62,13 +60,6 @@ Due to the overshooting problem of pure momentum, enhanced variants have been cr
 
 * Nesterov Accelerated Gradient (NAG): A "look-ahead" version that calculates the gradient at an approximate future point ($\theta_t - \beta v_{t-1}$) rather than the current position, allowing the optimizer to damp its momentum early if it sees an upcoming slope increase. [1, 11] 
 * Hybrid Adaptive Optimizers: Modern algorithms like Adam combine the direction-reinforcing power of Momentum with adaptive learning rates (like RMSProp) to scale step sizes individually for each parameter. [1, 13] 
-
-If you are looking to apply this technique to a project, let me know:
-
-* What programming framework or language you are using (e.g., Python from scratch, PyTorch, TensorFlow)
-* The nature of the optimization problem (e.g., deep neural networks, linear regression, non-convex loss function)
-
-I can provide a tailored code snippet or mathematical proof to help you implement it.
 
 [1] [https://www.geeksforgeeks.org](https://www.geeksforgeeks.org/machine-learning/ml-momentum-based-gradient-optimizer-introduction/)
 [2] [https://optimization.cbe.cornell.edu](https://optimization.cbe.cornell.edu/index.php?title=Momentum)
