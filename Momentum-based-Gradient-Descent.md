@@ -23,7 +23,7 @@ Where:
 To map it out intuitively.
 Here is the breakdown:
 
-   1. The Gradient is the enabling force: It provides the raw directional push (acceleration) based on the immediate slope of the hill.
+   1. The Gradient $$\nabla J(\theta_t)$$ is the enabling force: It provides the raw directional push (acceleration) based on the immediate slope of the hill.
    2. The $(1-\beta)$ component controls that force: It throttles or gates how much of that new pushing force is allowed to alter the current state at this specific moment.
    3. The $\beta$ component damps the velocity directly: It continuously degrades the accumulated history ($v_{t-1}$), ensuring old momentum drains away so the system doesn't spiral out of control.
 
