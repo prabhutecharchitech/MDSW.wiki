@@ -30,7 +30,7 @@ Here is the breakdown:
 ## Hyperparameter boundary
 
 The momentum hyperparameter $\beta$ ranges from 0 to 1, strictly defined as the semi-open interval $[0, 1)$. In practical machine learning applications, $\beta$ is almost always set between 0.8 and 0.99. The standard industry default is 0.9.
-## Why the boundaries matter:
+### Why the boundaries matter:
 
 * At $\beta = 0$: The algorithm completely ignores past history. It behaves exactly like vanilla gradient descent.
 * At (0 < $\beta$ < 1): The velocity acts as an exponentially weighted moving average. It effectively averages the last $\frac{1}{1-\beta}$ steps of gradients.
