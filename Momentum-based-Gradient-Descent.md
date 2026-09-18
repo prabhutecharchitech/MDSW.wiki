@@ -16,6 +16,7 @@ Where:
 * α is the learning rate. [1, 2, 7, 8, 9] 
 
 (Note: In some alternative implementations, the (1 - β) scaling factor is omitted from the velocity equation, leaving $v_t = \beta \cdot v_{t-1} + \alpha \cdot \nabla J(\theta_t)$, though both achieve the same qualitative smoothing effect by adjusting the effective step size).
+
 ------------------------------
 ## Key Advantages over Vanilla Gradient Descent
 
