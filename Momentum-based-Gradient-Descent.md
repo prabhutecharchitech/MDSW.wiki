@@ -1,4 +1,6 @@
 Momentum-based gradient descent is an extension of the standard gradient descent algorithm that introduces an accumulation of past gradients to accelerate convergence and reduce oscillatory behavior. Inspired by the physical concept of a ball rolling down a hill, it uses an exponentially weighted moving average of past gradients to carry forward a "velocity" that pushes the optimization process through flat regions, plateaus, and local minima. [1, 2, 3, 4, 5, 6] 
+
+
 ## The Mathematical Formula
 The standard formulation of Momentum-based gradient descent modifies the parameters at each time step t using the following update rules:
 
@@ -16,6 +18,16 @@ Where:
 * α is the learning rate. [1, 2, 7, 8, 9] 
 
 (**Note:** In some alternative implementations, the (1 - β) scaling factor is omitted from the velocity equation, leaving $v_t = \beta \cdot v_{t-1} + \alpha \cdot \nabla J(\theta_t)$, though both achieve the same qualitative smoothing effect by adjusting the effective step size).
+
+## Intuition
+To map it out intuitively.
+Here is the breakdown:
+
+   1. The Gradient is the enabling force: It provides the raw directional push (acceleration) based on the immediate slope of the hill.
+   2. The $(1-\beta)$ component controls that force: It throttles or gates how much of that new pushing force is allowed to alter the current state at this specific moment.
+   3. The $\beta$ component damps the velocity directly: It continuously degrades the accumulated history ($v_{t-1}$), ensuring old momentum drains away so the system doesn't spiral out of control.
+
+
 
 ------------------------------
 ## Key Advantages over Vanilla Gradient Descent
