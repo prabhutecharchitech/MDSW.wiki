@@ -28,11 +28,6 @@ NOTE: **Although filter is configured as square with its side value(by user), th
 | Color Image | 3 (RGB) | 3 × 3 | 3 × 3 × 3 = 27 weights |
 | Deep Feature Map | 64 (Intermediate layer) | 5 × 5 | 5 × 5 × 64 = 1,600 weights |
 
-Are you trying to calculate the total number of parameters for a specific layer, or are you designing a custom CNN architecture? Let me know the details, and I can help you verify the math!
-If you want to run the calculation for a full layer, let me know:
-
-* The number of filters ($c_{out}$) in the layer
-* Whether you want to include the bias terms in the total parameter count
 
 ## Parameter Per Neuron:
 
@@ -151,16 +146,10 @@ From a nested-loop perspective, you are performing a triple summation to generat
 
 $$\text{Output Pixel} = \text{Activation}\left( \sum_{\text{channels}} \left( \sum_{\text{rows}} \sum_{\text{columns}} \text{Filter}_{r,c} \times \text{Patch}_{r,c} \right) + \text{Bias} \right)$$ 
 
-Your two-step conceptualization is entirely correct:
+Two-step conceptualization:
 
    1. Summation 1 (Spatial): The Frobenius product sums up the element-wise multiplications across rows and columns within each individual channel.
    2. Summation 2 (Depth): Those individual channel results are summed together across all channels to collapse the depth into a single final value.
-
-Now that you have mastered the forward pass mechanics, would you like to:
-
-* See how 1x1 convolutions simplify this math to just focus on channels?
-* Check out the formula for how stride and padding affect the output resolution?
-* Look at a PyTorch/TensorFlow code snippet that puts this into action?
 
 
 
