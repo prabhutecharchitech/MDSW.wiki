@@ -148,7 +148,9 @@ To summarise:
 
 
 From a nested-loop perspective, you are performing a triple summation to generate a single output pixel for one filter:
+
 $$\text{Output Pixel} = \text{Activation}\left( \sum_{\text{channels}} \left( \sum_{\text{rows}} \sum_{\text{columns}} \text{Filter}_{r,c} \times \text{Patch}_{r,c} \right) + \text{Bias} \right)$$ 
+
 Your two-step conceptualization is entirely correct:
 
    1. Summation 1 (Spatial): The Frobenius product sums up the element-wise multiplications across rows and columns within each individual channel.
