@@ -1,5 +1,5 @@
 
-Summary of CNN basics:
+## Summary of CNN basics:
 
 * Each pixel in a image has n channels 
 * Channels form, apart from resolution, another dimension
