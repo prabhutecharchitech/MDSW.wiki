@@ -27,11 +27,13 @@ $$R_{3\_layers} = 3 \times (3 - 1) + 1 = 7$$
 Imagine looking at a massive mosaic wall (the input image) through a long, telescoping brass tube.
 Instead of using one massive, wide-mouthed tube (a $7\times7$ filter) that captures a huge chunk of the mosaic but weighs a ton, VGG builds a compound telescope. At the bottom layer, a row of tiny $3\times3$ lenses looks at the mosaic. Each lens only sees a tiny $3\times3$ patch.
 
+```text
 Layer 3 (Top)         [   1x1 View   ]  <- Has a 7x7 view of the bottom!
                            /   |   \
 Layer 2 (Middle)      [3x3]  [3x3]  [3x3]
                       / | \  / | \  / | \
 Layer 1 (Bottom)     [][][][][][][][][][]  <- Pixels on the raw image
+```
 
 One floor up, a second layer of $3\times3$ lenses looks down at the outputs of the first layer. Because the first layer's lenses overlap, a single lens on the second floor naturally aggregates information from a $5\times5$ patch of the original mosaic.
 Go up to the third floor, and a $3\times3$ lens looking at the second floor now commands a full $7\times7$ view of the original mosaic.
