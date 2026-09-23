@@ -45,6 +45,7 @@ To Summarize.
 * Both use a sliding window approach across the spatial dimensions (Height × Width).
 * Convolution modifies channels (and can also modify resolution based on stride/padding).
 * Pooling modifies resolution only, keeping the number of channels exactly the same.
+* Convolution usually use more than one filter, pooling uses only one filter
 
 
 ## The core motive of Convolution and Pooling:
