@@ -7,7 +7,7 @@
 * Filter also contains same number of channels as the input image
 * After convolution the number of channels depends on the number filters in the layer
 * The Frobenius product of 2d filter matrix of given $$\text{i} {th}$$ channel with matrix of $$\text{i} {th}$$ channel in the image is calculated and summed together across all channels of that pixel
-* The summation of this products are then used in activation
+* The summation of this products are then used in activation of that pixel
 
 
 From a nested-loop perspective, you are performing a triple summation to generate a single output pixel for one filter:
