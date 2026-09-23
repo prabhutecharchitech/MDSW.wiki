@@ -71,7 +71,7 @@ To solve this core limitation of VGG, the industry developed major architectural
 * Network in Network (NiN) & Inception (Global Average Pooling): They completely eliminated the massive, 100-million parameter Fully Connected layers at the top, replacing them with a single spatial average step, instantly slashing network sizes.
 * ResNet (Residual Learning): Instead of forcing the gradient to fight its way through every single $3\times3$ layer sequentially, ResNet added identity shortcut connections ("skip connections") that allow information to bypass layers. This completely cracked the depth barrier, allowing networks to scale to over 1,000 layers.
 
-Now that the spatial mechanics of VGG's uniform receptive fields and its parameter trade-offs are established, would you like to explore:
+Next to explore:
 
    1. The exact structural breakdown of VGG-16 vs. VGG-19?
    2. The mechanical details of how ResNet's skip connections bypassed the deep optimization barrier?
