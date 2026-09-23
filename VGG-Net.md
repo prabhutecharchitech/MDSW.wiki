@@ -7,7 +7,9 @@ Instead of a single, wide-angle lens capturing an $11\times11$ patch of an image
 ## 3. The Launchpad
 The core mechanism VGG introduced was the homogenous factorization of convolutions. They discarded all large filters and standardized the entire network on a single building block: the $3\times3$ convolutional filter with a stride of 1.
 The ultimate point of VGG was to establish Depth as a Primary Axis of Power. By breaking down large spatial transformations into a uniform assembly line of tiny $3\times3$ steps, they drastically slashed parameter counts while simultaneously injecting more non-linear activation functions (ReLUs) into the network. This allowed them to push network depth to 16 and 19 layers for the first time, proving that structural simplicity and extreme depth outperform complex, wide filters.
+
 ------------------------------
+
 ## Phase 2: Formula, Spatial Translation, & Mental Theater## 1. The Equation
 The core mathematical driver of VGG is the equivalence of the Effective Receptive Field (ERF). Stacking $C$ consecutive convolutional layers, each with a kernel size of $k \times k$ and a stride of $1$, yields an effective receptive field size $R$ of:
 $$R = C \times (k - 1) + 1$$ 
@@ -35,7 +37,9 @@ One floor up, a second layer of $3\times3$ lenses looks down at the outputs of t
 Go up to the third floor, and a $3\times3$ lens looking at the second floor now commands a full $7\times7$ view of the original mosaic.
 As information flows up this tower, the spatial resolution contracts, but the channel dimension widens like a opening wedge. The data enters as a wide, flat sheet (e.g., $224\times224\times3$). As it passes through Max-Pooling checkpoints, the sheet is chopped in half spatially, but the machine doubles the number of feature channels (from 64 to 128, then 256, then 512).
 Visually, the spatial details are being crushed into a dense, narrow column, while the abstract semantic meaning expands horizontally into hundreds of distinct, specialized feature maps.
+
 ------------------------------
+
 ## Phase 3: Boundary Simulations & Stress Testing## 1. The Zero Case (No Stacking / $C=1$, $k=1$)
 If you set $C=1$ and drop the kernel size to $1\times1$, the formula collapses to $R = 1$. Spatial context tracking drops to absolute zero. The spatial engine becomes completely blind to geometry, shapes, or textures. The machinery turns into a pixel-by-pixel color filter, unable to tell the difference between a striped tiger and scattered random noise of the same color.
 ## 2. The Extreme Case (Infinite Depth without Pooling)
@@ -50,7 +54,9 @@ $$\text{Parameters} = 1 \times (7 \times 7 \times V \times V) = 49V^2$$
 $$\text{Parameters} = 3 \times (3 \times 3 \times V \times V) = 27V^2$$ 
 
 The Concrete Anchor: At any point in the network, choosing the VGG three-layer stack over the old single-layer method tracks the exact same amount of history/context ($7\times7$) while cutting memory footprints and parameter weights by 44.9% ($22V^2$ saved), while forcing the data through 3 consecutive non-linear transformations instead of just 1.
+
 ------------------------------
+
 ## Phase 4: Proactive Gap Closure & Next Horizons## 1. The Breaking Point
 Despite its geometric elegance, VGG has a massive, structural failure mode: The Fully Connected Memory Wall and Computational Inertia.
 Because VGG keeps the channel dimensions exceptionally wide (512 channels) in its deepest layers and transitions directly into massive Fully Connected (FC) dense layers at the top, it creates a massive parameter bottleneck. VGG-16 contains over 138 million parameters, and over 100 million of them are crammed into the heavy, brute-force dense layers at the exit gate.
