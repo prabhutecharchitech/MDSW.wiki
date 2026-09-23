@@ -3,10 +3,10 @@
 
 * Each pixel in a image has n channels 
 * Channels form, apart from resolution, another dimension
-* Filter scan collapses the channels. 
-* After convolution the number of channels depends on the number filters in the layer
+* Convolution filter scan collapses the channels. 
 * Filter also contains same number of channels as the input image
-* The Frobenius product of 2d filter matrix of given ith channel with matrix of ith channel in the image is calculated and summed together
+* After convolution the number of channels depends on the number filters in the layer
+* The Frobenius product of 2d filter matrix of given $$\text{i} {th}$$ channel with matrix of $$\text{i} {th}$$ channel in the image is calculated and summed together
 * The summation of this products are then used in activation
 
 
