@@ -70,7 +70,7 @@ In Chapter 9 of the universally recognized textbook, [Deep Learning](https://www
 
 * The Book's Stance: They explain that pooling summarizes the responses of a whole local neighborhood. By reporting these summary statistics (like the maximum value) at wider intervals (using strides), the network achieves computational efficiency because fewer downstream pooling units are required. Furthermore, they highlight that it discards redundant information to help the network become invariant to small local translations (shifts) in the input image. [4, 5] 
 
-Both sources explicitly confirm your premise: the core purpose of this pipeline is to trade raw, expensive spatial precision for highly dense, computationally efficient semantic features. [6, 7] 
+Both sources explicitly confirm the premise discussed here: the core purpose of this pipeline is to trade raw, expensive spatial precision for highly dense, computationally efficient semantic features. [6, 7] 
 
 [1] [https://yann.lecun.com](http://yann.lecun.com/exdb/publis/pdf/lecun-98.pdf)
 [2] [https://davidstutz.de](https://davidstutz.de/notes-on-goodfellows-deep-learning-textbook/)
