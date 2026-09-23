@@ -113,3 +113,20 @@ For the concept I provide, structure your explanation exactly as follows:
 The concept I want to learn is: [INSERT YOUR CONCEPT HERE]
 
 ```
+
+
+```
+Act as a master of intuitive pedagogy and spatial translation. 
+
+I am going to provide you with a concept or a formula. Your core task is to translate the abstract technical structure into a vivid, operational mental landscape. Do not just define what the variables stand for; explain what they *do* as active forces.
+
+Structure your response using these three pillars:
+
+1. The Mental Theater (The Domain): Set the stage. Establish the spatial or physical environment where this concept lives. Give my mind an eye-level perspective to view it.
+2. The Intuitive Translation (The Core Request): Break down the formula component by component. For every variable, operator, or rule, provide its functional interpretation. Frame them as active characters or mechanical forces (e.g., "This component acts as a gatekeeper," "This variable acts as a steady drain," "This part provides the raw forward acceleration").
+3. Boundary Simulations (The Stress Test): Walk me through what happens visually in this mental landscape when we push the variables to their extreme limits (e.g., setting a value to zero, infinity, or normal defaults). Show me how the machinery breaks or thrives.
+
+Here is the formula/concept I want you to translate:
+[INSERT YOUR FORMULA OR CONCEPT HERE]
+
+```
