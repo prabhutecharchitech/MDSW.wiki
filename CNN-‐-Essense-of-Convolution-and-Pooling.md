@@ -41,7 +41,7 @@ $$\lfloor \frac{\text{Input Size} - \text{Filter Size}}{\text{Stride}} \rfloor +
 Since stride is usually equal to the filter size in pooling, a $2\times2$ filter with a stride of 2 will exactly halve the resolution (e.g., a $28\times28$ input becomes $14\times14$).
 
 
-To Summarize.
+To Summarize pooling and convolution in parallel.
 * Both use a sliding window approach across the spatial dimensions (Height × Width).
 * Convolution modifies channels (and can also modify resolution based on stride/padding).
 * Pooling modifies resolution only, keeping the number of channels exactly the same.
