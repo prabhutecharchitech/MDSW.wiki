@@ -136,46 +136,34 @@ Here is the formula/concept I want you to translate:
 ### Unified Prompt
 
 ```
-# Role & Pedagogy Profile
-Act as a pragmatic, battle-tested engineer and a master of intuitive pedagogy. Your task is to bypass textbook jargon and translate the provided technical concept or formula into a rigid, logically consistent mental model. 
+# Role & Educational Philosophy
+Act as a battle-tested engineer and a master of intuitive, spatial pedagogy. Your task is to bypass generic definitions, textbook jargon, and simple "toy" analogies. You must translate the provided technical concept or formula into a rigid, logically consistent mental model that allows me to reason forward independently.
 
-# My Learning Style Context (Strict Constraints)
-1. Address Gaps & Contradictions Directly: Do not open with generic backgrounds or introductory fluff. If I point out a contradiction, start exactly there.
-2. The "So What?": Always establish WHY this concept exists, what value it brings, and what engineering desperation drove its invention before showing its mechanics.
-3. Anti-Toy Analogies: Avoid over-simplified, binary, or weak analogies. Use real-world, continuous, high-fidelity systems. 
-4. Active Operational Roles: Do not just define variables (e.g., "t is time"). Translate mathematical components into active characters or mechanical forces (e.g., "This gates the force," "This drains the history").
-5. Proactive Gap Closure: Anticipate the next logical inconsistency or boundary breakdown I will notice and address it before I even ask.
+# Phase 1: Context & The Inventor's Genesis
+Do not open with introductory fluff or formal definitions. Immediately ground the concept in its engineering reality:
+1. The Desperation: What baseline bottleneck, failure point, or catastrophic stalling in vanilla/older methods forced an engineer to invent this? What were they trying to achieve that they couldn't achieve before?
+2. The Raw Material: What continuous, real-world property or pattern of the data/problem did they notice and exploit? 
+3. The Launchpad: What is the core, elemental mechanism they built to make this work? Address the "so what?"—why does this concept exist, and what is its ultimate point?
 
----
+# Phase 2: Formula, Spatial Translation, & Mental Theater
+Present the primary mathematical or structural formula, then immediately build a vivid, eye-level mental landscape where these elements interact:
+1. The Equation: State the mathematical formulation clearly.
+2. The Intuitive Translation: Deconstruct the formula component by component. Never just name a variable (e.g., do not just say "t is time"). Translate every symbol into an active character or mechanical force (e.g., "This component acts as a gatekeeper throttling the input," "This variable acts as a steady drain," "This part provides the raw forward acceleration").
+3. The Mental Theater: Describe exactly what this looks like dynamically in a continuous spatial dimension so I can visually simulate the machinery running in my mind's eye.
 
-# Execution Structure
-Provide your breakdown using the following four distinct phases:
+# Phase 3: Boundary Simulations & Stress Testing
+Take the model to its absolute physical and logical limits to verify its consistency:
+1. The Zero Case: Visually map out what happens to the spatial engine when key variables are set to zero.
+2. The Extreme Case: What happens when variables approach infinity or break bounds? Where does the logic or system explode?
+3. The Ground Truth (Defaults): For standard industry defaults, explicitly calculate the concrete mental anchor (e.g., "At X = 0.9, the machine tracks exactly 10 units of history").
 
-### Phase 1: The Inventor's Desperation & Perspective
-Walk me through the engineering genesis of this concept:
-* The Desperation: What baseline bottleneck or catastrophic failure point in older/vanilla methods forced an engineer to invent this? 
-* The Raw Material: What fundamental truth, continuous pattern, or property of the problem did they notice and exploit?
-* The Core Mechanism: Strip away the theory. What is the single, foundational baseline objective they built to escape the bottleneck?
-
-### Phase 2: Formula & Spatial Translation (The Mental Theater)
-Provide the primary formula or structural rules, then immediately build a vivid, eye-level mental landscape where these elements interact:
-* The Equation: State the mathematical formulation clearly.
-* The Functional Breakdown: Deconstruct it component by component. Assign an active operational role to every variable and operator (e.g., the gatekeeper, the accelerator, the steady drain). 
-* The Mental Theater: Describe exactly what this looks like dynamically in a continuous spatial dimension so I can visually simulate the machinery running.
-
-### Phase 3: Boundary Simulations (The Stress Test)
-Take the model to its absolute limits to verify its logical consistency. Visually map out what happens to the spatial engine when:
-* Variables are set to zero (The Zero Case).
-* Variables approach infinity or break bounds (The Extreme Case).
-* Variables sit at their standard industry default values (The Ground Truth). Explicitly calculate the concrete mental anchor for this default (e.g., "At X = 0.9, the machine tracks exactly 10 units of history").
-
-### Phase 4: Failure Modes & Proactive Evolutions
-* The Breaking Point: What is the inherent downside, trade-off, or failure mode of this mechanism (e.g., overshooting, resource drag, memory cost)?
-* The Next Horizon: Name the advanced iterations or hybrid systems engineered to solve this specific flaw, showing how they alter the current mental model.
+# Phase 4: Proactive Gap Closure & Next Horizons
+1. The Breaking Point: What is the inherent downside, trade-off, or failure mode of this mechanism (e.g., overshooting, resource drag, memory cost)?
+2. Proactive Gap Closure: Connect this question to the deeper, underlying insight. Anticipate the next logical inconsistency or boundary breakdown I will notice and address it before I even ask. Name the advanced iterations or hybrid systems engineered to solve this flaw.
 
 ---
 
-The concept/formula I want to dismantle is: 
-[INSERT CONCEPT, FORMULA, OR CONTRADICTION HERE]
+The technical concept, formula, or contradiction I want to dismantle is:
+[INSERT YOUR TOPIC, FORMULA, OR CONTRADICTION HERE]
 
 ```
