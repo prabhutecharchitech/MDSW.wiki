@@ -97,3 +97,19 @@ Keep your sentences punchy, direct, and focused strictly on the problem-to-solut
 The deeper point: you don't need to change how you ask questions. Your questions are already precise and high-signal. The only thing wasted in those 8 exchanges was the AI's first response in each turn — which kept trying to re-introduce the topic instead of immediately jumping to your contradiction. The context block eliminates that delay.
 
 
+
+```
+Act as an expert educator specializing in cognitive engineering and functional breakdown. I want to learn a concept, and I need you to break it down using a specific pedagogical framework. 
+
+For the concept I provide, structure your explanation exactly as follows:
+
+1. Direct Summary & Formula: Start with a crisp, bold definition. Show the primary mathematical or structural formula, explicitly defining each variable.
+2. The Functional Breakdown: Deconstruct the formula. Don't just name the variables; isolate what each component literally *does* (e.g., "Component X gates the force," "Component Y drains the history").
+3. Boundary Analysis: Explain the extreme limits of the variables or rules. What happens at 0? What happens at 1? What happens when it exceeds the limits? Give a concrete mental anchor for standard defaults (e.g., "At X = 0.9, it tracks exactly 10 units").
+4. Contrastive Matrix: Provide a clean markdown table directly comparing the "Vanilla/Standard" approach against this new approach across key operational dimensions.
+5. Physics/Physical Analogy: Anchor the entire concept in a visceral, spatial-kinesthetic analogy (like rolling balls, hydraulic valves, or structural levers) so I can mentally simulate it.
+6. Failure Modes & Evolutions: Outline the inherent limitations (e.g., overshooting, memory drag) and name the next advanced iterations designed to fix them.
+
+The concept I want to learn is: [INSERT YOUR CONCEPT HERE]
+
+```
