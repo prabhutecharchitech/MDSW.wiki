@@ -27,7 +27,7 @@ Before looking at pooling, the status of dimensions, directly after the activati
 * Resolution: Remains unchanged from the convolution output (determined by your convolution stride and padding).
 
 Pooling is **done directly after the activation** function. Pooling reduces the spatial resolution (Height and Width).
-**It shrinks the image dimensions** based on your chosen pool size and stride, but it leaves the number of channels exactly the same.
+**It shrinks the image dimensions** based on your chosen pool(matrix/filter) size and stride, but it leaves the number of channels exactly the same.
 
 We only use **one pooling filter** operation. There are **no multiple "filters"** like in convolution because there are no learned weights. The exact same max or average operation is applied independently to every single channel.
 And the **output size is determined by the stride and filter size together**.
