@@ -563,9 +563,9 @@ steps:
 
 ```
 
-```
-Setup explained
-```
+---
+# Setup files explained
+---
 
 
 Here are the config, setup, and format files with their exact content preserved, paired with clear explanations of how they work and what the unfamiliar terms mean.
