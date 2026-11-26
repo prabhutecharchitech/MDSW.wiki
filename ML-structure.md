@@ -562,3 +562,221 @@ steps:
 }
 
 ```
+
+
+
+
+Here are the config, setup, and format files with their exact content preserved, paired with clear explanations of how they work and what the unfamiliar terms mean.
+
+---
+
+## `pyproject.toml`
+
+This is the standard modern Python project configuration file. It defines how your project is packaged, what libraries it requires, and how developer tools (`pytest`, `ruff`, `mypy`) behave.
+
+```toml
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "churn-ml"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4", "mypy>=1.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+```
+
+### What Key Sections Mean
+
+* **`[build-system]`:** Tells `pip` and build tools which packaging library (`setuptools`) is needed to turn this folder into an installable Python package.
+* **`[project]`:** Sets the package name (`churn-ml`), version, minimum Python version, and runtime `dependencies` needed just to run the code.
+* **`[project.optional-dependencies]` (`dev`):** Extra packages only needed during development (testing, linting, type checking), not required in production.
+* **`[tool.setuptools.packages.find]` (`where = ["src"]`):** Tells `setuptools` to look inside `src/` for importable Python packages (`churn_ml`).
+* **`[tool.pytest.ini_options]`:** Configures `pytest` defaults, such as looking for tests in the `tests` directory.
+
+---
+
+## `Makefile`
+
+A `Makefile` defines shortcuts (`targets`) for repetitive shell commands so everyone on the team runs the exact same commands.
+
+```makefile
+install:
+	pip install -e ".[dev]"
+
+lint:
+	ruff check src tests scripts
+	mypy src
+
+test:
+	pytest
+
+train:
+	python scripts/train.py --config configs/base.yaml
+
+evaluate:
+	python scripts/evaluate.py --config configs/base.yaml
+
+predict:
+	python scripts/batch_predict.py --config configs/base.yaml
+
+```
+
+### What `pip install -e ".[dev]"` Does
+
+* **`pip install`:** Installs your project into the active Python environment so any file or script can do `from churn_ml...` without manually adjusting `PYTHONPATH`.
+* **`.` (dot):** Refers to the current project directory (where `pyproject.toml` lives).
+* **`-e` (editable mode):** Links Python directly to your live source files in `src/churn_ml/` instead of copying them into `site-packages`. When you edit code in `src/`, changes take effect immediately without reinstalling.
+* **`[dev]`:** Also installs the optional `dev` dependencies (`pytest`, `ruff`, `mypy`) listed in `pyproject.toml`.
+
+---
+
+## YAML Config Files (`configs/`)
+
+YAML files store settings separately from Python code so you can change hyperparameters, thresholds, or file paths without editing code.
+
+### `configs/base.yaml`
+
+Points to the sub-configs for each part of the workflow and defines output artifact paths.
+
+```yaml
+data_config: "configs/data/default.yaml"
+model_config: "configs/model/logistic.yaml"
+train_config: "configs/train/default.yaml"
+artifacts:
+  model_path: "artifacts/model.joblib"
+  predictions_path: "artifacts/predictions.csv"
+
+```
+
+### `configs/data/default.yaml`
+
+Holds dataset-level settings such as which column is the prediction target and the train/test split ratio.
+
+```yaml
+target_col: "churn"
+test_size: 0.2
+
+```
+
+### `configs/model/logistic.yaml`
+
+Holds model-specific hyperparameters (`max_iter` and regularization strength `c`).
+
+```yaml
+max_iter: 200
+c: 1.0
+
+```
+
+### `configs/train/default.yaml`
+
+Holds training run settings, such as the random `seed` for reproducibility.
+
+```yaml
+seed: 42
+
+```
+
+---
+
+## Pipeline Config (`infra/pipeline.yaml`)
+
+Describes the sequence of steps in an automated workflow/pipeline and the commands each step runs.
+
+```yaml
+name: churn-training-pipeline
+steps:
+  - name: train
+    command: python scripts/train.py --config configs/base.yaml
+  - name: evaluate
+    command: python scripts/evaluate.py --config configs/base.yaml
+
+```
+
+---
+
+## Dockerfiles (`docker/`)
+
+Dockerfiles are recipes for building container images—isolated environments containing the OS, Python, dependencies, and code so runs behave consistently across machines.
+
+### `docker/Dockerfile.train`
+
+Builds a container image configured to run the training script by default.
+
+```dockerfile
+FROM python:3.11-slim
+WORKDIR /app
+COPY pyproject.toml .
+COPY src/ src/
+COPY configs/ configs/
+COPY scripts/ scripts/
+RUN pip install --no-cache-dir .
+CMD ["python", "scripts/train.py", "--config", "configs/base.yaml"]
+
+```
+
+### `docker/Dockerfile.serve`
+
+Builds a container image configured to run batch inference (`batch_predict.py`) by default.
+
+```dockerfile
+FROM python:3.11-slim
+WORKDIR /app
+COPY pyproject.toml .
+COPY src/ src/
+COPY configs/ configs/
+COPY scripts/ scripts/
+RUN pip install --no-cache-dir .
+CMD ["python", "scripts/batch_predict.py", "--config", "configs/base.yaml"]
+
+```
+
+---
+
+## Notebook JSON (`notebooks/01_eda.ipynb`)
+
+Jupyter notebooks (`.ipynb`) are stored under the hood as JSON text files rather than plain `.py` scripts.
+
+```json
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "metadata": {},
+   "outputs": [],
+   "source": ["from churn_ml.data.loader import load_dataset\n", "load_dataset().head()"]
+  }
+ ],
+ "metadata": {},
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
+
+```
+
+### What `"cells"` (and Related Fields) Mean
+
+* **`"cells"`:** A JSON list containing every block (cell) in the notebook from top to bottom.
+* **`"cell_type"`:** Whether that block is `"code"` (executable Python) or `"markdown"` (formatted notes/text).
+* **`"source"`:** The actual lines of code or text inside that cell, stored as an array of strings.
+* **`"execution_count"`:** The run number shown next to the cell (`[1]`, `[2]`, etc.), or `null` if it hasn't been executed / outputs were cleared.
+* **`"outputs"`:** Saved results produced when the cell ran (tables, plots, text, or errors).
+* **`"nbformat"` / `"nbformat_minor"`:** The notebook file format version (`4.5`) used by Jupyter tools to parse the JSON.
