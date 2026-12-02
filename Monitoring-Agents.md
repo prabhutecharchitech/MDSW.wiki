@@ -150,3 +150,73 @@ llm_provider_errors_total{provider="anthropic", status="429"} = 3
 1. Join **Traces**, **Eval Scores**, **HITL Events**, and **Cost/Latency** on `trace_id` (plus `prompt_version`, `doc_version`, and `model_version`).
 2. Aggregate into dashboards grouped by `grade`, `subject`, and `version`.
 3. Alert on thresholds—for example: `groundedness_score < 0.85` (5-min rolling average), `edit_ratio > 0.35` on a chapter, `429/5xx error rate > 2%`, or `p95 latency` breaching SLA.
+
+---
+
+---
+
+
+Here is the end-to-end architecture showing how the curriculum ingestion, multi-agent content generation, interactive RAG Q&A, and human-in-the-loop (HITL) paths feed into a unified observability and evaluation pipeline.
+
+```
++---------------------------------------------------------------------------------------------------+
+|                                      1. APPLICATION & AGENT LAYER                                 |
+|                                                                                                   |
+|  [Curriculum Docs (PDF/Syllabus)]                                                                 |
+|         |                                                                                         |
+|         v  (Chunk & Embed + Version Tag)                                                          |
+|  [Vector DB / Knowledge Base] <-------------------+                                               |
+|         |                                         |                                               |
+|         +---> [Path A: Batch Content Agents]      |  (Only Approved Content Indexed)              |
+|         |       Syllabus Parser -> Lesson Drafter -> Curriculum Checker                           |
+|         |             |                                                                           |
+|         |             v                                                                           |
+|         |     [HITL Review Queue] ---> (Approve / Edit + Error Tags) ---> [Published Content] ----+
+|         |                                                                                         |
+|         +---> [Path B: Live RAG Q&A Agent] <--- [Student / Teacher Query]                         |
+|                 Retriever -> Reranker -> Grounded Answer + Citations                              |
++---------|--------------------|--------------------|-------------------------|---------------------+
+          |                    |                    |                         |
+          | (A) Traces         | (C) HITL Events    | (A) Traces              | (D) Metrics/Logs
+          v                    v                    v                         v
++---------------------------------------------------------------------------------------------------+
+|                                   2. TELEMETRY INGESTION LAYER                                    |
+|                                                                                                   |
+|   [OpenTelemetry Collector (OTLP)]  <--- Standardized gen_ai.* Spans, Metrics & Event Logs        |
++---------|-----------------------------------------|-------------------------|---------------------+
+          |                                         |                         |
+          v                                         v                         v
++-----------------------------------+   +-----------------------+   +-------------------------------+
+|  3. TRACE & OBSERVABILITY STORE   |   |  4. ASYNC EVAL ENGINE |   |  5. METRICS & ALERTING        |
+|                                   |   |                       |   |                               |
+|  * End-to-end trace_id tree       |   |  * Sample 10-20% runs |   |  * TTFT & p95 latency         |
+|  * Retrieved chunks & scores      |-->|  * LLM-as-a-Judge     |   |  * Token & USD/INR cost/job   |
+|  * Agent handoffs & retry loops   |   |    (Groundedness &    |   |  * 429 / 5xx error rates      |
+|  * Prompt / Model / Doc versions  |   |     Grade alignment)  |   |  * Threshold alerts (Slack/PD)|
++-----------------|-----------------+   +-----------|-----------+   +---------------|---------------+
+                  |                                 |                                 |
+                  +---------------------------------+---------------------------------+
+                                                    | (Joined on trace_id)
+                                                    v
++---------------------------------------------------------------------------------------------------+
+|                                 6. ANALYTICS & FEEDBACK LOOP                                      |
+|                                                                                                   |
+|  * Unified Dashboards (by Grade, Subject, Prompt/Model Version)                                   |
+|  * Rejected / High-Edit HITL Items ---> Curated Regression Dataset ---> Pre-Release CI/CD Tests   |
++---------------------------------------------------------------------------------------------------+
+
+```
+
+---
+
+### How Data Flows Through the Monitoring Stack
+
+1. **Application & Agent Layer:** Separates heavy asynchronous batch generation (**Path A**) from low-latency live RAG Q&A (**Path B**), gating public indexing behind **HITL approval**.
+2. **Telemetry Ingestion Layer:** Every agent span, retrieval call, HITL edit event, and API metric is emitted via an **OpenTelemetry (OTLP) Collector** tagged with a shared `trace_id` plus `doc_version`, `prompt_version`, and `model_version`.
+3. **Trace, Eval & Metrics Stores:**
+* **Traces** capture span trees, chunk scores, and handoff payloads.
+* **Async Eval Engine** scores a live sample (10–20%) for groundedness and grade-level alignment without adding latency to user requests.
+* **Metrics & Alerting** tracks latency, token spend, and provider error spikes in real time.
+
+
+4. **Analytics & Feedback Loop:** Joins traces, eval scores, HITL edit ratios, and costs on `trace_id`, automatically routing rejected or heavily edited outputs into your offline regression test suite.
